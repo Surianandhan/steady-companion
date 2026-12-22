@@ -22,7 +22,7 @@ A free, calm companion for panic attacks, anxiety and heartbreak.
 - **The server decides what the AI is told.** The browser only sends the conversation, the person's country and time zone, and a few checked fields. The server writes all the instructions itself and caps how long replies can be. Anyone can still send it messages directly, so the real protections against misuse and cost are the rate limits and your spend limit (below).
 - **Clear about being an AI.** Before the first message, a notice explains that the chat is an AI, that replies can be wrong, and where messages go. The person confirms they're 18 or older and agrees before chatting; the server refuses messages without that agreement. Every AI reply is labelled "Steady · AI", and a reminder appears every 20 messages or 30 minutes.
 - **Works when things fail.** If the chat is busy, switched off or unreachable, the page says so calmly and points to Crisis help, breathing and grounding. A copy of the pages is kept on the device, so the crisis lines open even offline or if the site is down.
-- **Only where it's allowed.** The chat switches off in places where Anthropic doesn't offer its API (`lib/regions.js`), and anywhere else you choose.
+- **Only where it's allowed.** The chat is offered only in countries on Anthropic's supported list. It is also off where a visitor's location is unknown, and by default in five US states whose laws restrict AI in mental-health support (Illinois, Nevada, Maine, Rhode Island and Utah). You can switch it off in more places, or offer it only in some (`lib/regions.js`). Everything else on the site works everywhere.
 - **Refusal fallback.** If Claude's safety system declines a reply, the server asks the API to retry on a fallback model (server-side fallbacks), and the page shows a gentle message with the Crisis help button if it still can't answer.
 
 ## Privacy
@@ -53,10 +53,17 @@ You need a [Vercel](https://vercel.com) account (the free Hobby plan works) and 
 | `CHAT_DAILY_LIMIT` | `400` | Most chat messages the site answers in a day, counted on each server instance. |
 | `RATE_LIMIT_ID` | (none) | Optional, for code-based limits: the ID of a Firewall rate-limit rule made for the `@vercel/firewall` SDK, checked per visitor. Not needed if you added the path rule in step 5. |
 | `GLOBAL_RATE_LIMIT_ID` | (none) | Optional: the ID of a second SDK rate-limit rule, checked once for the whole site, so the hourly cap is shared across instances. |
-| `CHAT_BLOCKED_COUNTRIES` | (none) | Extra countries where the chat is switched off, as two-letter codes, for example `GB,IE`. Places Anthropic doesn't serve are always blocked. |
-| `CHAT_BLOCKED_REGIONS` | (none) | Extra states or provinces where the chat is switched off, as ISO codes, for example `US-IL,US-NV`. |
+| `CHAT_ALLOWED_COUNTRIES` | (all supported) | Offer the chat only in these countries, as two-letter codes, for example `IN,NZ`. `none` switches it off everywhere. Places Anthropic doesn't serve are always off. |
+| `CHAT_BLOCKED_COUNTRIES` | (none) | Countries where the chat is switched off, for example `GB,IE`. |
+| `CHAT_BLOCKED_REGIONS` | `US-IL,US-NV,US-ME,US-RI,US-UT` | States or provinces where the chat is switched off, as ISO codes. Setting it replaces the default; `none` blocks no region. |
 
-**Before you rely on it**, read the privacy notice and make sure it matches how you run the site, including how people can contact you. Laws about AI chat and health information differ by country and US state, and some apply to free sites run by individuals.
+**Before you turn the chat on**, read the privacy notice and make sure it matches how you run the site, including how people can contact you. Laws about AI chat and health information differ by country and US state, and many apply to free sites run by individuals. This isn't legal advice, but research done for this project in December 2026 found, for example:
+
+- **EU, EEA and UK:** data protection law applies to a free site. If you don't live there, you need a representative in the EU and in the UK, and a data processing agreement with your host (Vercel offers one only on paid plans). The EU AI Act also requires clear AI disclosure. If you can't do that, switch the chat off there with `CHAT_BLOCKED_COUNTRIES`.
+- **US states:** several states restrict AI in mental-health support (off by default here), and companion-chatbot laws in California, New York and, from 2027, Washington, Colorado, Oregon and others require AI disclosure, reminders, crisis protocols and in some cases yearly reports.
+- **India:** the Digital Personal Data Protection Rules add consent, grievance and record-keeping duties from 13 May 2027.
+
+Changes to settings apply from the next deployment.
 
 **Cost.** Each chat reply sends the instructions (about 5,500 tokens, cached for an hour so they cost about a twentieth after the first message), the recent conversation, and gets back a short reply plus the model's thinking. As a rough estimate, that is 1 to 5 US cents per message on Claude Opus 5.5 and about half that on Claude Sonnet 5.5. Check real costs in the Claude Console after the first day.
 

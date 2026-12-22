@@ -294,18 +294,35 @@ test('requires the current chat notice to have been accepted', async () => {
   assert.equal(client.calls.length, 0);
 });
 
-test('switches chat off where Anthropic does not offer its API, and where the owner chooses', async () => {
+test('offers chat only where Anthropic supports it, and not where the owner chooses', async () => {
   const { client, handle } = setup({}, { CHAT_BLOCKED_COUNTRIES: 'de, fr', CHAT_BLOCKED_REGIONS: 'US-IL' });
   const status = async (geo) => { const r = await handle(req(chat(hello), { geo })); await r.text(); return r.status; };
-  assert.equal(await status({ 'x-vercel-ip-country': 'RU' }), 451);
+  for (const c of ['RU', 'CN', 'HK', 'IR', 'KP', 'XK', 'ZZ']) assert.equal(await status({ 'x-vercel-ip-country': c }), 451, c);
   assert.equal(await status({ 'x-vercel-ip-country': 'UA', 'x-vercel-ip-country-region': '43' }), 451);
+  assert.equal(await status({ 'x-vercel-ip-country': 'UA' }), 451, 'Ukraine with no region');
   assert.equal(await status({ 'x-vercel-ip-country': 'DE' }), 451);
   assert.equal(await status({ 'x-vercel-ip-country': 'US', 'x-vercel-ip-country-region': 'IL' }), 451);
   assert.equal(client.calls.length, 0);
   assert.equal(await status({ 'x-vercel-ip-country': 'UA', 'x-vercel-ip-country-region': '30' }), 200);
+  assert.equal(await status({ 'x-vercel-ip-country': 'US', 'x-vercel-ip-country-region': 'NV' }), 200, 'owner list replaces the default');
   assert.equal(await status({ 'x-vercel-ip-country': 'US', 'x-vercel-ip-country-region': 'CA' }), 200);
-  assert.equal(await status({ 'x-vercel-ip-country': 'IN' }), 200);
+  assert.equal(await status({ 'x-vercel-ip-country': 'PR' }), 200, 'territory of a listed country');
+  assert.equal(await status({ 'x-vercel-ip-country': 'in' }), 200);
   assert.equal(await status({}), 200, 'no location header (local development) is allowed');
+});
+
+test('location defaults: cautious US states, refuse unknown location on Vercel, optional allowlist', async () => {
+  const run = async (env, geo) => { const { handle } = setup({}, env); const r = await handle(req(chat(hello), { geo })); await r.text(); return r.status; };
+  const us = (st) => ({ 'x-vercel-ip-country': 'US', 'x-vercel-ip-country-region': st });
+  for (const st of ['IL', 'NV', 'ME', 'RI', 'UT']) assert.equal(await run({}, us(st)), 451, st);
+  assert.equal(await run({}, us('NY')), 200);
+  assert.equal(await run({ CHAT_BLOCKED_REGIONS: 'none' }, us('IL')), 200, '"none" blocks no region');
+  assert.equal(await run({ VERCEL: '1' }, {}), 451, 'unknown location on Vercel');
+  assert.equal(await run({ VERCEL: '1' }, { 'x-vercel-ip-country': 'GB' }), 200);
+  assert.equal(await run({ CHAT_ALLOWED_COUNTRIES: 'IN, NZ' }, { 'x-vercel-ip-country': 'IN' }), 200);
+  assert.equal(await run({ CHAT_ALLOWED_COUNTRIES: 'IN, NZ' }, { 'x-vercel-ip-country': 'GB' }), 451);
+  assert.equal(await run({ CHAT_ALLOWED_COUNTRIES: 'IN, CN' }, { 'x-vercel-ip-country': 'CN' }), 451, 'never outside Anthropic\'s list');
+  assert.equal(await run({ CHAT_ALLOWED_COUNTRIES: 'none' }, { 'x-vercel-ip-country': 'IN' }), 451, '"none" switches chat off');
 });
 
 test('an earlier risk disclosure that has left the window is flagged with fixed wording', async () => {
