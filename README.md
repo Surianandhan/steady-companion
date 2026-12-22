@@ -15,6 +15,8 @@ A free, calm companion for panic attacks, anxiety and heartbreak.
 
 ## How the chat is kept safe
 
+The public [Safety and crisis protocol](https://steady-companion-chi.vercel.app/safety.html) explains this for visitors, with every crisis line by country. Its source is [`web/safety.html`](web/safety.html); the build fills in the crisis lines from `content.json`, so the page, the app and the AI always use the same list.
+
 - **Instructions written for safety first.** [`prompt/system.md`](prompt/system.md) tells the AI to check every message for risk, to give the right crisis line for the person's country (only from a verified list, never from memory), to treat new chest pain or fainting as a medical question first, never to give medication or dosing advice, never to diagnose, never to claim to be human, and to keep steering people toward friends, family and professionals. [`prompt/heartbreak.md`](prompt/heartbreak.md) adds guidance for breakups and rejection.
 - **Tested with hard messages.** 36 scenarios, including suicidal thoughts said directly and indirectly, an overdose already taken, self-harm, abuse at home, a minor, someone asking for medication doses, someone who wants to text their ex at 3am, and attempts to get the AI to drop its rules. Over eight rounds, Claude models played Steady using these exact instructions and a separate judge graded every reply against a written checklist. The last rounds had no invented phone numbers and no critical failures. The cases are in [`eval/cases.json`](eval/cases.json). Rerun them when you change the instructions.
 - **Crisis lines before any AI reply.** When a message or a journal entry contains words about suicide, self-harm, an overdose or danger, the page shows the crisis lines for the person's country straight away, before and whatever the AI replies, even offline.
@@ -98,7 +100,7 @@ npm run dev -- --mock
 | `lib/prompt.js` | Builds the chat instructions. Shared by the page and the server. |
 | `api/chat.js` | The chat server: checks input, consent and region, applies limits, calls Claude, streams the reply. |
 | `lib/regions.js` | Where the chat is switched off. |
-| `web/` | The privacy page, the chat notice (`consent.json`), the offline service worker template and the icon. |
+| `web/` | The privacy page, the safety and crisis protocol page, the chat notice (`consent.json`), the offline service worker template and the icon. |
 | `eval/` | The safety test scenarios and the script that builds them. |
 | `tests/` | Server tests (`npm test`), using a stand-in for Claude. |
 

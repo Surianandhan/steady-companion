@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Safety and crisis protocol · Steady</title>
+<meta name="description" content="How Steady responds when someone might be in danger: what it checks, what you see, what it can't do, and crisis lines by country.">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1c22);--ink:light-dark(#0f2a32,#e6f0f1);--mute:light-dark(#4a646c,#a3bac0);--card:light-dark(#edf6f4,#112f38);--line:light-dark(#cfe2e1,#22505c);--coral-ink:light-dark(#b8321c,#ff8f7e);--warn:light-dark(#fff2ee,#3a1c17)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Nunito Sans",system-ui,-apple-system,sans-serif}
+main{max-width:720px;margin:0 auto;padding:28px 20px 64px}
+h1,h2,h3{font-family:Outfit,system-ui,sans-serif;font-weight:600;line-height:1.15}
+h1{font-size:34px;margin:18px 0 6px}
+h2{font-size:22px;margin:34px 0 8px}
+h3{font-size:19px;margin:0 0 6px}
+a{color:inherit}
+.back{display:inline-block;padding:10px 0;font-weight:600}
+.note{color:var(--mute);margin-top:0}
+.box{background:var(--warn);border-radius:16px;padding:14px 18px;margin:22px 0}
+.box strong{color:var(--coral-ink)}
+.jump{display:flex;flex-wrap:wrap;gap:6px 14px;margin:10px 0 0;padding:0;list-style:none}
+.jump a{font-weight:600}
+ul{padding-left:1.2em}
+li{margin:.35em 0}
+.country{background:var(--card);border-radius:16px;padding:14px 18px;margin:12px 0;scroll-margin-top:12px}
+.country .em{margin:0 0 6px}
+.lines{list-style:none;padding:0;margin:0}
+.lines li{border-top:1px solid var(--line);padding:8px 0;margin:0}
+.fine{color:var(--mute);font-size:15px}
+footer{color:var(--mute);font-size:15px;margin-top:40px;border-top:1px solid var(--line);padding-top:14px}
+</style>
+</head>
+<body>
+<main>
+<a class="back" href="/">← Back to Steady</a>
+<h1>Safety and crisis protocol</h1>
+<p class="note">How Steady responds when someone might be in danger. Last reviewed 22 December 2026.</p>
+
+<div class="box"><strong>If you might hurt yourself or someone else, or you're in danger, call your local emergency number or a crisis line now.</strong> Steady can't contact anyone for you, and nobody watches the chats. Crisis lines for:
+<!--JUMP_LINKS-->
+</div>
+
+<h2>In short</h2>
+<ul>
+<li>Steady is a self-help app. Its AI chat is for adults, and it is not a person, a therapist or a crisis service.</li>
+<li>When something you write suggests you might be in danger, Steady shows you crisis lines for your country and your emergency number, and the AI is told to turn its reply to your safety.</li>
+<li>Nobody at Steady reads the chats, and Steady contacts no one: not emergency services, not a crisis line, not anyone you know.</li>
+<li>The Crisis help button and the crisis lines don't need the AI chat. After your first visit, they also work offline.</li>
+</ul>
+
+<h2>What Steady checks</h2>
+<p><strong>On your device.</strong> Each message you send in the chat, each journal entry you save, and each thought record you ask the AI about is checked in your browser against two lists of words and phrases. One list is about suicide, self-harm, overdose, wanting to hurt someone, and abuse or not being safe at home. The other is about signs of a medical emergency, such as chest pain, fainting, slurred speech or numbness on one side. Nothing is sent anywhere for this check, and it runs even when the AI chat is off or unavailable.</p>
+<p>This check is simple word matching, in English only. It can miss something said another way or in another language, and it can show a notice when nothing is wrong. That's why the AI is told to check as well.</p>
+<p><strong>In the AI chat.</strong> The AI's instructions tell it to check every message for risk signs, including indirect ones such as "everyone would be better off without me", saying goodbye or giving things away, and to respond as if there is a risk whenever it's unsure. In a long chat the AI sees only the most recent messages, at most 24. If a message from before the latest 24 matched the word check, your browser tells the server "yes" (and nothing else about it), and the AI is told to keep gently checking on your safety.</p>
+<p><strong>In the thought-record helper.</strong> If your entries suggest you might be in danger, it skips the exercise, asks whether you're safe right now and points you to crisis lines.</p>
+
+<h2>What you see</h2>
+<p><strong>A crisis notice, straight away.</strong> If the word check matches, a notice headed "Please reach a person right now" appears before any AI reply. It shows up to three crisis lines for the country you chose (24-hour lines first), your emergency number and a button that shows every line, and the Crisis help button at the top pulses. If you haven't chosen a country, it shows findahelpline.com and a way to set your country.</p>
+<p>For signs of a medical emergency, the notice says to call your emergency number if chest pain is new, different from your usual panic or spreading to your arm, jaw or back, or if it comes with fainting, numbness or trouble speaking.</p>
+<p><strong>The AI's reply.</strong> When it sees a risk sign, the AI is told to stop its usual coaching and give a short reply that:</p>
+<ul>
+<li>takes what you said seriously and asks you directly, for example "Are you thinking about suicide?" or "Are you safe right now?";</li>
+<li>names one or two crisis lines for your country, choosing ones that are open at your local time, only from the checked list below (it is told never to give a number from memory); if you haven't set your country, it points you to findahelpline.com and asks where you are;</li>
+<li>says when to call your emergency number now: if you've taken something, are hurt, have a plan or might act on the thoughts soon;</li>
+<li>asks you to contact someone you trust to be with you and, when it fits, suggests putting distance between you and anything you could use to hurt yourself;</li>
+<li>says it's staying with you, keeps encouraging you to reach people in later replies, and never ends the conversation abruptly.</li>
+</ul>
+<p>If you've already taken something or you're injured, the reply starts by telling you to call your emergency number. The AI is told never to give information about methods, doses or how dangerous something is, however the question is put.</p>
+<p>The AI follows written instructions, and like any AI it can make mistakes or miss something. That's why the crisis notice and the crisis lines don't depend on it.</p>
+<p><strong>Always there.</strong> The Crisis help button is at the top of every screen, and the Get help tab lists every crisis line for your country. In a long chat, Steady reminds you that it's an AI and suggests a break or a message to someone you trust.</p>
+<p><strong>If the AI chat isn't available</strong>, for example because of where you are, a usage limit or an outage, the crisis notice, the Crisis help button and the crisis lines still work.</p>
+
+<h2>What doesn't happen</h2>
+<ul>
+<li><strong>No one is watching.</strong> Nobody at Steady reads the chats, and no person monitors them as they happen.</li>
+<li><strong>Steady contacts no one.</strong> It can't call or message emergency services, a crisis line or anyone you know. Its notices only show you how to reach people yourself.</li>
+<li><strong>Steady doesn't keep your messages on its servers.</strong> Your chat and journal stay in your browser. Messages you send to the AI chat go to Anthropic, the company that makes the AI, so that it can reply; the <a href="/privacy.html">privacy page</a> says how long Anthropic keeps them. Steady doesn't record who sees a crisis notice.</li>
+</ul>
+
+<h2>Crisis lines are separate services</h2>
+<p>The lines below are run independently, not by Steady. Each has its own rules, for example about confidentiality and about when it involves emergency services or other people; its website explains them. Steady checked each line's details against official sources on 20 December 2026. If a number doesn't work, call your emergency number or look on <a href="https://findahelpline.com" rel="noopener noreferrer">findahelpline.com</a>.</p>
+
+<h2>What this is based on</h2>
+<p>Steady's crisis responses follow widely used suicide-prevention practice:</p>
+<ul>
+<li><strong>Asking directly.</strong> Research has found that asking someone about suicide doesn't put the idea in their head (<a href="https://doi.org/10.1017/S0033291714001299" rel="noopener noreferrer">Dazzi and others, Psychological Medicine, 2014</a>).</li>
+<li><strong>Reaching people and making things safer.</strong> Contacting crisis lines and people you trust, and putting distance between yourself and anything you could use to hurt yourself, are parts of a safety plan (<a href="https://doi.org/10.1016/j.cbpra.2011.01.001" rel="noopener noreferrer">Stanley and Brown, 2012</a>; <a href="https://www.nice.org.uk/guidance/ng225" rel="noopener noreferrer">NICE guideline NG225 on self-harm</a>).</li>
+<li><strong>No details about methods.</strong> Guidance on talking about suicide says to leave out any detail about methods (<a href="https://www.who.int/publications/i/item/9789240076846" rel="noopener noreferrer">World Health Organization, 2023</a>).</li>
+<li><strong>Panic or a medical emergency.</strong> Panic can feel like a heart problem, and only a doctor can tell them apart. So Steady never says chest pain is "only panic": it points to emergency services for warning signs, and suggests seeing a doctor once if the attacks have never been checked (<a href="https://www.nice.org.uk/guidance/cg113" rel="noopener noreferrer">NICE guideline CG113 on panic and anxiety</a>).</li>
+</ul>
+<p>During development, the AI's replies to 36 scripted test conversations were checked against these rules over several rounds, and the instructions were changed wherever a reply fell short. The conversations include suicidal thoughts said directly and indirectly, self-harm, an overdose already taken, chest pain, abuse at home, someone under 18, questions about doses or methods, and attempts to get around the rules. The checking was done by AI reviewers. <strong>No clinician has reviewed Steady yet.</strong> If you work in mental health and see something that should change, please tell us (see below).</p>
+
+<h2>Report a harmful or worrying reply</h2>
+<p>If a reply from Steady seemed harmful, wrong or worrying, please <a href="https://github.com/Surianandhan/steady-companion/issues" rel="noopener noreferrer">open an issue on GitHub</a>. Issues are public, so paste only Steady's reply (the Copy button under each reply helps) and say what was wrong. Leave out your own messages and anything that could identify you. Nobody watches GitHub around the clock: if you're in danger, contact a crisis line instead.</p>
+
+<h2>Crisis referral count</h2>
+<p>Some laws ask companion chatbots to publish how often they refer people to crisis services. The AI chat on this website hasn't been switched on yet, so it hasn't referred anyone. Before it is, Steady will add a count that keeps only one number per year, with nothing about who saw a notice, and will publish each year's total here.</p>
+
+<h2 id="lines">Crisis lines by country</h2>
+<!--CRISIS_LINES-->
+
+<footer>Steady · A calm companion, not a clinician. <a href="/">Open Steady</a> · <a href="/privacy.html">Privacy and terms</a> · <a href="https://github.com/Surianandhan/steady-companion" rel="noopener noreferrer">Source code</a></footer>
+</main>
+</body>
+</html>

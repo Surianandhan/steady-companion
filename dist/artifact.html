@@ -459,7 +459,7 @@ footer{max-width:1240px;margin:0 auto;padding:0 max(16px,3vw) 40px;font-size:14p
 <dialog id="crisisDlg" aria-labelledby="dlgTitle">
   <div class="dlg">
     <h2 id="dlgTitle">You don't have to get through this alone</h2>
-    <p>If you're thinking about hurting yourself, or you don't feel safe, please reach a real person now. These are free and confidential.</p>
+    <p>If you're thinking about hurting yourself, or you don't feel safe, please reach a real person now.</p>
     <div id="dlgBody"></div>
     <p class="fine">Not in this country? <button class="link" type="button" id="dlgCountry">Change where you are</button></p>
     <div class="row" style="margin-top:12px"><a class="btn" href="#ground" id="dlgGround">Ground me while I wait</a><button class="btn ghost" type="button" id="dlgClose">Close</button></div>
@@ -755,7 +755,7 @@ function addTools(m,text){const tools=el('div',{class:'tools'});
   if(S.tts)tools.append(el('button',{type:'button',text:'Read aloud',onclick:()=>speak(text)}));
   tools.append(el('button',{type:'button',text:'Copy',onclick:()=>copy(text,null)}));m.append(tools)}
 function addAlert(kind,target){const c=country();const a=el('div',{class:'alert',role:'alert'});
-  if(kind==='risk'){a.append(el('h3',{text:'Please reach a person right now'}),el('p',{text:'What you wrote sounds really serious, and you deserve support from a real person right now. Steady is an AI and can\'t contact anyone for you. You can call or text, free and confidential:'}));
+  if(kind==='risk'){a.append(el('h3',{text:'Please reach a person right now'}),el('p',{text:'What you wrote sounds really serious, and you deserve support from a real person right now. Steady is an AI and can\'t contact anyone for you. You can call or text:'}));
     const ul=el('ul'),always=r=>/24\/7/.test(r.hours||'');for(const r of crisisFor(c.id).slice().sort((x,y)=>always(y)-always(x)).slice(0,3))ul.append(el('li',{},[el('strong',{text:r.name+': '}),r.phone?telLink(r.phone):'',r.text?' · '+r.text:'',always(r)?' (24/7)':r.hours?' ('+r.hours+')':'']));
     ul.append(el('li',{},['Emergency: ',el('strong',{text:c.em})]));if(c.id==='other')ul.append(el('li',{},['Find a line: ',el('a',{href:'https://findahelpline.com',target:'_blank',rel:'noopener',text:'findahelpline.com'})]));a.append(ul);
     a.append(el('div',{class:'row'},[el('button',{class:'btn coral',type:'button',text:'Show all crisis lines',onclick:openCrisis}),c.id==='other'?el('button',{class:'link',type:'button',text:'Set my country',onclick:()=>{location.hash='help'}}):null]));

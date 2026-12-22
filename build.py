@@ -4,7 +4,7 @@
   public/index.html   the website (chat through /api/chat; served by Vercel)
   lib/content.js      the data the chat server needs
 """
-import base64, hashlib, json, pathlib, re, shutil, sys
+import base64, hashlib, html, json, pathlib, re, shutil, sys
 
 here = pathlib.Path(__file__).parent
 content = json.loads((here / "content.json").read_text())
@@ -72,6 +72,56 @@ for name in ("privacy.html", "favicon.svg", "404.html"):
     if src.exists():
         shutil.copyfile(src, pub / name)
 
+# Safety and crisis protocol page: the crisis lines come from content.json, the
+# same checked list the app and the AI use, so the three can never disagree.
+def esc(v):
+    return html.escape(str(v), quote=True)
+
+def tel_links(phone):
+    parts = re.split(r"\s+or\s+|\s*/\s*", str(phone))
+    out = []
+    for x in parts:
+        digits = re.sub(r"[^\d+]", "", x)
+        out.append('<a href="tel:%s">%s</a>' % (esc(digits), esc(x.strip())) if len(digits) >= 3 else esc(x))
+    return " or ".join(out)
+
+def crisis_sections():
+    jump, sections = [], []
+    for c in content["countries"]:
+        cid = "line-" + c["id"]
+        jump.append('<li><a href="#%s">%s</a></li>' % (cid, esc(c["name"])))
+        rows = [r for r in content["crisis"] if r["country"] == c["id"]]
+        if c["id"] == "other":
+            body = ('<p class="em">In danger now? Call <strong>%s</strong>.</p>'
+                    '<p>Find a helpline near you at <a href="https://findahelpline.com" rel="noopener noreferrer">findahelpline.com</a>, '
+                    'or choose your country in Steady\'s Get help tab if it\'s listed.</p>' % esc(c["em"]))
+        else:
+            items = []
+            for r in rows:
+                bits = []
+                if r.get("phone"):
+                    bits.append("Call " + tel_links(r["phone"]))
+                if r.get("text"):
+                    bits.append(esc(r["text"]))
+                meta = " · ".join(esc(x) for x in (r.get("hours"), r.get("note")) if x)
+                site = r.get("url", "")
+                assert site.startswith("https://"), r
+                label = re.sub(r"^https://(www\.)?", "", site).rstrip("/")
+                items.append('<li><strong>%s</strong><br>%s%s<br><a class="fine" href="%s" rel="noopener noreferrer">%s</a></li>' % (
+                    esc(r["name"]), " · ".join(bits), ('<br><span class="fine">%s</span>' % meta) if meta else "", esc(site), esc(label)))
+            assert items, "no crisis lines for " + c["id"]
+            body = '<p class="em">In danger now? Call <strong>%s</strong>.</p><ul class="lines">%s</ul>' % (esc(c["em"]), "".join(items))
+        sections.append('<section class="country" id="%s" aria-labelledby="%s-h"><h3 id="%s-h">%s</h3>%s</section>' % (
+            cid, cid, cid, esc(c["name"]), body))
+    return '<ul class="jump">%s</ul>' % "".join(jump), "\n".join(sections)
+
+safety = (here / "web" / "safety.html").read_text()
+for marker in ("<!--JUMP_LINKS-->", "<!--CRISIS_LINES-->"):
+    assert safety.count(marker) == 1, marker
+jump_html, lines_html = crisis_sections()
+safety = safety.replace("<!--JUMP_LINKS-->", jump_html).replace("<!--CRISIS_LINES-->", lines_html)
+(pub / "safety.html").write_text(safety)
+
 # Self-hosted fonts (SIL Open Font License), so visitors' browsers never contact Google.
 fonts = pub / "fonts"
 fonts.mkdir(exist_ok=True)
@@ -95,8 +145,8 @@ if css is not None:
     (fonts / "fonts.css").write_text("\n".join(css) + "\n")
 
 # Offline copy (service worker) for the website.
-core = ["/", "/privacy.html", "/favicon.svg", "/fonts/fonts.css"] + sorted("/fonts/" + f.name for f in fonts.glob("*.woff2"))
-version = hashlib.sha256((web + (pub / "privacy.html").read_text() + "".join(core)).encode()).hexdigest()[:12]
+core = ["/", "/privacy.html", "/safety.html", "/favicon.svg", "/fonts/fonts.css"] + sorted("/fonts/" + f.name for f in fonts.glob("*.woff2"))
+version = hashlib.sha256((web + (pub / "privacy.html").read_text() + safety + "".join(core)).encode()).hexdigest()[:12]
 sw = (here / "web" / "sw.template.js").read_text().replace("__VERSION__", version).replace("__FILES__", json.dumps(core))
 (pub / "sw.js").write_text(sw)
 
