@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy and terms · Steady</title>
+<meta name="description" content="How Steady handles your information, and the terms for using it.">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1c22);--ink:light-dark(#0f2a32,#e6f0f1);--mute:light-dark(#4a646c,#a3bac0);--card:light-dark(#edf6f4,#112f38);--line:light-dark(#cfe2e1,#22505c);--coral-ink:light-dark(#b8321c,#ff8f7e);--warn:light-dark(#fff2ee,#3a1c17)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Nunito Sans",system-ui,-apple-system,sans-serif}
+main{max-width:720px;margin:0 auto;padding:28px 20px 64px}
+h1,h2{font-family:Outfit,system-ui,sans-serif;font-weight:600;line-height:1.15}
+h1{font-size:34px;margin:18px 0 6px}
+h2{font-size:22px;margin:34px 0 8px}
+a{color:inherit}
+.back{display:inline-block;padding:10px 0;font-weight:600}
+.note{color:var(--mute);margin-top:0}
+.box{background:var(--warn);border-radius:16px;padding:14px 18px;margin:22px 0}
+.box strong{color:var(--coral-ink)}
+ul{padding-left:1.2em}
+li{margin:.35em 0}
+code{font-size:.92em;background:var(--card);border-radius:6px;padding:1px 5px}
+footer{color:var(--mute);font-size:15px;margin-top:40px;border-top:1px solid var(--line);padding-top:14px}
+</style>
+</head>
+<body>
+<main>
+<a class="back" href="/">← Back to Steady</a>
+<h1>Privacy and terms</h1>
+<p class="note">Last updated 21 December 2026.</p>
+
+<div class="box"><strong>If you might hurt yourself or someone else, or you are in danger, contact your local emergency number or a crisis line now.</strong> Steady's Crisis help button lists free lines for your country. Steady is not an emergency service, and nobody watches the chats.</div>
+
+<h2>What Steady is</h2>
+<p>Steady is a free self-help and wellbeing resource for adults, for moments when you feel panicky, worried or heartbroken. It offers guided breathing, grounding exercises, a private journal, a plain-language guide, crisis lines and an AI chat for emotional support and reflection. It is not a medical device or a healthcare service. It is not meant to diagnose, assess, monitor, treat or prevent any condition, it is not a substitute for a doctor, therapist or other professional, and it is not a crisis service. The crisis lines and the guidance on finding help were checked against official sources on 20 December 2026. Numbers can change, so if one doesn't work, use <a href="https://findahelpline.com" rel="noopener noreferrer">findahelpline.com</a> or your emergency number.</p>
+
+<h2>The AI chat</h2>
+<ul>
+<li>The chat is an AI: Claude, a model made by Anthropic. It is not a person, a therapist, a doctor or a crisis counsellor. Every reply, in the chat and in the thought record helper, is labelled "Steady · AI".</li>
+<li>Its replies can be wrong, incomplete or out of date. Don't rely on them for facts, and check anything important with a doctor or another qualified person.</li>
+<li>The chat is for adults, 18 and over. Everything else on the site is for everyone.</li>
+<li>Before your first message, Steady shows a short notice and asks you to confirm you're 18 or older and agree to your messages being sent to Anthropic. It reminds you during long chats that it is an AI, and it points you to real people and crisis lines when something sounds serious. Nobody reads the chats, and Steady never contacts anyone on your behalf.</li>
+<li>The chat isn't available in places where Anthropic doesn't offer its service<span id="region-extra"></span>. Everything else on the site works everywhere.</li>
+</ul>
+
+<h2>What stays on your device</h2>
+<p>Steady has no accounts, no cookies, no analytics and no advertising or tracking code. Your journal, your chat history, your settings (your country and the optional "about you" note), your answer to the chat notice and a random ID (see below) are kept only in your own browser's storage. Your browser also keeps a copy of Steady's pages, so the breathing tools and crisis lines open even without a connection. Steady's server never receives your saved journal entries. If you ask for help with a thought record, the fields you filled in are sent (see below). To delete everything, use <strong>Delete everything Steady saved on this device</strong> under Get help, then Your settings, or clear this site's data in your browser. Anyone who uses your browser could see what is stored there, so on a shared device, delete it when you're done.</p>
+
+<h2>What is sent when you chat</h2>
+<p>When you send a chat message, or ask for help with a thought record, your browser sends the following to Steady's server:</p>
+<ul>
+<li>the most recent part of the conversation (up to 24 messages), or the thought record fields you filled in</li>
+<li>the country you chose (so Steady can give the right crisis lines) and your time zone (so it knows whether it is late at night for you)</li>
+<li>your optional "about you" note, if you wrote one</li>
+<li>how many messages you've sent in this chat and roughly how long it has lasted, and, if an earlier message that is no longer sent mentioned suicide, self-harm or an overdose, a yes/no flag so the AI keeps checking on your safety</li>
+<li>the version of the chat notice you agreed to, and a random ID your browser made for itself the first time you chatted. The ID isn't linked to your name, device or network address. Steady passes it to Anthropic so misuse can be traced to one browser rather than blocking everyone.</li>
+</ul>
+<p>Steady's server adds its instructions and passes this to Anthropic's Claude API, which writes the reply. Steady's server does not store or log what you write. To stop abuse, it keeps a count of requests from each network address in memory for up to a day, and it uses the approximate country your network address points to (provided by Vercel) to switch the chat off where it isn't offered.</p>
+<p><strong>Anthropic</strong> (Anthropic, PBC, in the USA) processes these messages to write the reply, under its commercial terms. Anthropic says it automatically deletes API messages within 30 days, but may keep them for up to 2 years if its automated safety systems flag a chat as breaking its usage policy, and longer where the law requires. It says it does not use them to train its models. See <a href="https://www.anthropic.com/legal/privacy" rel="noopener noreferrer">Anthropic's privacy policy</a>.</p>
+<p><strong>Vercel</strong> (Vercel Inc., in the USA) hosts the website and the chat server. Like any web host, it handles your network address and approximate location to deliver the site and protect it, and keeps short technical logs of requests (such as the page, time and status, not the content of your messages). See <a href="https://vercel.com/legal/privacy-policy" rel="noopener noreferrer">Vercel's privacy policy</a>.</p>
+<p><strong>Please leave out names, contact details and anything that could identify you or someone else.</strong> Don't paste other people's private messages in full; describe them instead.</p>
+
+<h2>Terms of use</h2>
+<ul>
+<li>Use Steady at your own discretion. It is provided free and as is, without any warranty, and the people who made it are not liable for decisions you make based on it. If you are worried about your health, see a doctor.</li>
+<li>Don't use the chat for anything other than support for yourself, don't try to make it produce harmful content, and don't send automated traffic. Limits apply to how many messages one person can send, and to how many the whole site can handle in an hour or a day.</li>
+<li>The chat may be switched off at any time, for example if costs or misuse become too high. Breathing, grounding, the journal, the guide and the crisis lines keep working without it.</li>
+<li>Steady is open source under the MIT licence. The code, the instructions given to the AI and the safety tests are public on <a href="https://github.com/Surianandhan/steady-companion" rel="noopener noreferrer">GitHub</a>.</li>
+</ul>
+
+<h2>Questions</h2>
+<p>Open an issue on the <a href="https://github.com/Surianandhan/steady-companion/issues" rel="noopener noreferrer">GitHub page</a>. Issues are public, so please don't include personal or health details.</p>
+
+<footer>Steady · A calm companion, not a clinician. <a href="/">Open Steady</a></footer>
+</main>
+</body>
+</html>

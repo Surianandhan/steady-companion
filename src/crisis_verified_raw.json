@@ -1,0 +1,680 @@
+[
+ {
+  "country": "United States",
+  "emergency_number": "911",
+  "emergency_source": "https://www.nimh.nih.gov/health/find-help (NIMH: 'In life-threatening situations, call 911 or go to the nearest emergency room.')",
+  "crisis_lines": [
+   {
+    "name": "988 Suicide & Crisis Lifeline",
+    "phone": "988 (Veterans: dial 988 then press 1; Spanish: dial 988 then press 2; LGBTQ+ youth: dial 988 then press 3; TTY: use your preferred relay service or dial 711 then 988)",
+    "text": "Text 988. Spanish: text AYUDA to 988. LGBTQ+ youth: text PRIDE to 988. Chat: chat.988lifeline.org. Deaf/Hard of Hearing: people with a videophone (VP) number, mainly ASL users, can call 988 by videophone, 24/7.",
+    "hours": "24/7/365",
+    "who_for": "Everyone ('The 988 Lifeline is for everyone'). You do not have to be suicidal to call: it is for anyone in emotional distress or crisis, or worried about someone. Free and confidential.",
+    "url": "https://988lifeline.org/",
+    "verified_on": "https://988lifeline.org/get-help/ ; https://988lifeline.org/get-help/what-to-expect/ (Press 1/2/3 menu, AYUDA and PRIDE keywords) ; https://988lifeline.org/help-yourself/for-deaf-hard-of-hearing/ (TTY, videophone) ; https://988lifeline.org/ ('for everyone', 24/7/365)",
+    "confidence": "verified"
+   },
+   {
+    "name": "Crisis Text Line",
+    "phone": "",
+    "text": "Text HOME to 741741 from anywhere in the United States. Spanish speakers can text HOLA to 741741. Web chat is at connect.crisistextline.org/chat.",
+    "hours": "24/7",
+    "who_for": "Anyone in the US going through a hard time, including stress, anxiety, loneliness, bullying, substance use, self-harm or suicidal thoughts. Free and confidential, though 'Message & data rates may apply'.",
+    "url": "https://www.crisistextline.org/",
+    "verified_on": "https://www.crisistextline.org/",
+    "confidence": "verified"
+   },
+   {
+    "name": "Veterans Crisis Line",
+    "phone": "Dial 988 then Press 1",
+    "text": "Text 838255. Chat online at veteranscrisisline.net.",
+    "hours": "24/7, 365 days a year",
+    "who_for": "Veterans, service members, National Guard and Reserve members, and the family and friends who support them. You do not need to be enrolled in VA benefits or health care.",
+    "url": "https://www.veteranscrisisline.net/",
+    "verified_on": "https://www.veteranscrisisline.net/ ; https://www.veteranscrisisline.net/get-help-now/text/",
+    "confidence": "verified"
+   }
+  ],
+  "therapist_steps": [
+   {
+    "text": "Start with a primary care provider. They can do an initial mental health screening and refer you to a mental health professional. If you have insurance, your insurer may have an app or online database where you can find a participating (in-network) provider.",
+    "url": "https://www.nimh.nih.gov/health/find-help",
+    "link_label": "NIMH: Help for Mental Illnesses",
+    "verified_on": "https://www.nimh.nih.gov/health/find-help"
+   },
+   {
+    "text": "Search FindTreatment.gov, SAMHSA's confidential, anonymous locator. Some facilities offer free or low-cost care, sliding-scale fees based on income, or payment assistance, and many accept Medicaid. Listings are updated once a year from a facility survey, so call ahead to confirm details. For referrals by phone, SAMHSA's National Helpline is 1-800-662-HELP (4357). It is free, confidential and open 24/7, in English and Spanish.",
+    "url": "https://findtreatment.gov/",
+    "link_label": "FindTreatment.gov",
+    "verified_on": "https://findtreatment.gov/ (the site loads its text with JavaScript, so its wording was read from the site's own script files. They show: 'Confidential. Anonymous.', 'updated annually', the sliding-scale and payment-assistance wording, 1-800-662-HELP (4357) and 'Treatment referral and information, 24/7'.) English/Spanish and 'free, confidential': https://www.samhsa.gov/find-help/helplines/national-helpline, seen only in search snippets because direct fetch returned 403."
+   },
+   {
+    "text": "If you work, ask HR whether your employer has an Employee Assistance Program (EAP). An EAP is free and confidential, your company pays for it, and it can help with mental health issues. EAPs typically offer assessments, short-term counseling and referrals. If you are a student, check your school's health center or peer support groups.",
+    "url": "https://www.nimh.nih.gov/health/find-help",
+    "link_label": "NIMH: EAPs and school resources",
+    "verified_on": "https://www.nimh.nih.gov/health/find-help ; https://www.opm.gov/frequently-asked-questions/work-life-faq/employee-assistance-program-eap/what-is-an-employee-assistance-program-eap/ (OPM: 'free and confidential assessments, short-term counseling, referrals, and follow-up services')"
+   },
+   {
+    "text": "If you lack adequate mental health insurance and cannot afford market rates, Open Path Collective is a nonprofit network of sliding-scale therapists. In the US, individual sessions cost $40-70 after a one-time US$65 membership fee. A limited number of $30 sessions with student interns are also offered. Annual household income must be below $100,000.",
+    "url": "https://openpathcollective.org/pricing-and-eligibility-for-affordable-therapy/",
+    "link_label": "Open Path Collective: Eligibility & Pricing",
+    "verified_on": "https://openpathcollective.org/pricing-and-eligibility-for-affordable-therapy/ (the page switches between US and CA prices; US values read from the page HTML) ; https://openpathcollective.org/open-path-therapists/faq/ ('US$40-70 per session for individual counseling')"
+   }
+  ],
+  "notes": "CHANGES: (1) emergency_source: corrected the NIMH quote to its actual wording ('In life-threatening situations, call 911 or go to the nearest emergency room.'). (2) 988: added the LGBTQ+ youth options (dial 988 then press 3, or text PRIDE to 988) and the veterans option (press 1). 988lifeline.org's What to Expect page lists both and says the Press 3 option 'has been restored'. Clarified that 988 videophone means calling 988 from a videophone (VP) number, per the Deaf/HoH page. Expanded verified_on. (3) Crisis Text Line: added the Spanish keyword HOLA to 741741 (stated on crisistextline.org). Reworded who_for to match the issues the site lists (stress, anxiety, loneliness, bullying, substance use, self-harm, suicidal thoughts). (4) Veterans Crisis Line: all details re-verified, no content change; added the /get-help-now/text/ page to verified_on. (5) Step 1: reworded to match NIMH's text; no factual change. (6) Step 2 (FindTreatment.gov): the sliding-scale/payment-assistance wording, annual updates and the 24/7 helpline number are now confirmed from FindTreatment.gov's own content, not just samhsa.gov snippets. Added Medicaid ('many others accept Medicaid'). The helpline's English/Spanish availability is still confirmed only from samhsa.gov search snippets (403 on direct fetch). (7) Step 3 (EAP): removed 'usually includes a few counseling sessions', because NIMH does not say this. Replaced it with OPM's description (assessments, short-term counseling, referrals). (8) Step 4 (Open Path): added verified figures (US$65 one-time membership, $30 student-intern sessions, household income below $100,000, must lack adequate insurance). (9) Notes: removed the claim that 'HHS has not ruled out removing it again', which no source I checked supports, and replaced it with KFF's funding caveat. Reworded the OIG audit summary to match the report title ('contained some inaccurate information'). OTHER NOTES: 988 replaced 1-800-273-TALK (8255) on July 16, 2022. The old number still works, and 988lifeline.org's FAQ says it will 'continue to function indefinitely'. The 988 'Press 3' LGBTQ+ youth service was ended on July 17, 2025 (SAMHSA statement). KFF dates its restoration to September 30, 2026, and 988lifeline.org confirms it is restored. KFF notes that no final FY2027 funding bill had passed (988 runs under a continuing resolution at FY2026 levels), so the service's future scope depends on Congress. The Trevor Project's role was not restored. Crisis Text Line's site also links a WhatsApp chat (+1 443-787-7678, pre-filled message 'CONNECT'), but does not describe it further, so it is left out of the main entry (unverified). Texting 838255 from outside the US may not work; use Veterans Crisis Line chat instead. A March 2025 HHS OIG audit (data as of April 2023) found that 66 of 100 sampled FindTreatment.gov facilities had some inaccurate information, such as addresses, so confirm details before relying on a listing. Still not verifiable from official pages (hrsa.gov returned 403 again): HRSA community health center sliding-fee details. Also not verified: text-to-911, which varies by location. Both are left out."
+ },
+ {
+  "country": "Canada",
+  "emergency_number": "9-1-1",
+  "emergency_source": "https://www.canada.ca/en/public-health/services/mental-health-services/mental-health-get-help.html ('If you're in immediate danger or need urgent medical support, call 9-1-1.'); also https://988.ca/ ('If your safety is at risk, call 9-1-1 right away')",
+  "crisis_lines": [
+   {
+    "name": "9-8-8: Suicide Crisis Helpline",
+    "phone": "Call 9-8-8",
+    "text": "Text 9-8-8",
+    "hours": "24 hours a day, 7 days a week, 365 days a year",
+    "who_for": "Anyone in Canada thinking about suicide, or worried about someone who is ('here to support anyone in need, no matter who they are or where they are in Canada'). Offered in English and French. Led and coordinated by CAMH and funded by the Government of Canada.",
+    "url": "https://988.ca/",
+    "verified_on": "https://www.canada.ca/en/public-health/services/mental-health-services/mental-health-get-help.html ; https://988.ca/ (call/text, 24/7/365) ; https://988.ca/about (who it is for, CAMH, funding) ; https://www.canada.ca/en/public-health/news/2023/11/9-8-8-suicide-crisis-helpline.html (English and French)",
+    "confidence": "verified"
+   },
+   {
+    "name": "Kids Help Phone",
+    "phone": "1-800-668-6868 (toll-free)",
+    "text": "Text CONNECT to 686868. Indigenous youth can text FIRST NATIONS, INUIT or METIS to 686868 to ask for a crisis responder from their community, if one is available. Live chat with a professional counsellor runs 7 p.m. to midnight ET.",
+    "hours": "24/7 by phone and text",
+    "who_for": "Young people aged 5 to 29 in Canada. Phone support is free, confidential and anonymous, with counsellors in English or French and interpreters for over 100 languages. Texting is free and confidential but NOT anonymous (a supervisor may access your information if needed for safety).",
+    "url": "https://kidshelpphone.ca/",
+    "verified_on": "https://www.canada.ca/en/public-health/services/mental-health-services/mental-health-get-help.html (phone, CONNECT to 686868, ages 5-29, 24/7) ; https://kidshelpphone.ca/ (Indigenous keywords, chat 7 p.m.-midnight ET) ; https://kidshelpphone.ca/call ; https://kidshelpphone.ca/text-faq ('confidential but not anonymous')",
+    "confidence": "verified"
+   },
+   {
+    "name": "Hope for Wellness Help Line",
+    "phone": "1-855-242-3310 (toll-free)",
+    "text": "Online chat available at hopeforwellness.ca",
+    "hours": "24/7",
+    "who_for": "All Indigenous people across Canada (First Nations, Inuit and Métis). Available in English and French, and in Cree, Ojibway and Inuktitut on request.",
+    "url": "https://www.hopeforwellness.ca/",
+    "verified_on": "https://www.hopeforwellness.ca/ ; https://www.canada.ca/en/public-health/services/mental-health-services/mental-health-get-help.html (languages)",
+    "confidence": "verified"
+   }
+  ],
+  "therapist_steps": [
+   {
+    "text": "Ontario: the Ontario Structured Psychotherapy (OSP) program offers free, publicly funded, short-term CBT to adults 18+ living in Ontario. It covers anxiety, including unexpected panic attacks, and no formal diagnosis is needed. In Toronto you can self-refer through CAMH, but self-referrals currently take about 4-5 months to process. Outside Toronto, CAMH sends you to Ontario Health's OSP page to find your regional network.",
+    "url": "https://www.camh.ca/en/patients-and-families/programs-and-services/ontario-structured-psychotherapy-osp-program",
+    "link_label": "CAMH: Ontario Structured Psychotherapy (OSP)",
+    "verified_on": "https://www.camh.ca/en/patients-and-families/programs-and-services/ontario-structured-psychotherapy-osp-program (Ontario Health's own OSP pages returned 403; the 'free, 18+, register via your network' details appear only in ontariohealth.ca search snippets)"
+   },
+   {
+    "text": "BounceBack is a free CMHA skill-building program for low mood, mild to moderate depression, anxiety, stress or worry. It is available in BC, Saskatchewan, Manitoba, Ontario, Quebec and New Brunswick. In Ontario it serves people aged 15+, uses phone coaching and online videos, and needs no referral: you can self-refer online.",
+    "url": "https://cmha.ca/bounce-back/adults-and-youth/",
+    "link_label": "CMHA BounceBack (choose your province)",
+    "verified_on": "https://cmha.ca/bounce-back/adults-and-youth/ (provinces, free) ; https://bouncebackontario.ca/ (15+, self-referral, phone coaching)"
+   },
+   {
+    "text": "Use the Government of Canada's mental health page to find programs in your province or territory. Examples are Counselling Alberta (affordable counselling with same-day appointments, 1-833-827-4230), BC's Help Starts Here navigation tool, and Quebec's free 24/7 Info-Social 811. In Ontario, ConnexOntario (1-866-531-2600, or text CONNEX to 247247) is free, confidential and 24/7, and can connect you to local mental health services.",
+    "url": "https://www.canada.ca/en/public-health/services/mental-health-services/mental-health-get-help.html",
+    "link_label": "Canada.ca: Get help with mental health",
+    "verified_on": "https://www.canada.ca/en/public-health/services/mental-health-services/mental-health-get-help.html (Counselling Alberta, Help Starts Here, Info-Social 811) ; https://www.connexontario.ca/ (ConnexOntario phone, text, 24/7, free; not listed on the Canada.ca page)"
+   },
+   {
+    "text": "Provincial health insurance covers psychologists only when they are employed by, for example, a hospital, community clinic, social agency or school. Psychologists in private practice bill you directly. Many people have extended health benefits through their employer that cover some psychological services each year, so check your plan.",
+    "url": "https://cpa.ca/public/decidingtoseeapsychologist/psychologistwhattoexpect/",
+    "link_label": "Canadian Psychological Association: What to expect",
+    "verified_on": "https://cpa.ca/public/decidingtoseeapsychologist/psychologistwhattoexpect/ (fetched directly)"
+   },
+   {
+    "text": "If you lack adequate benefits and cannot afford market rates, Open Path Collective's sliding-scale therapists in Canada charge $50-90 CAD per individual session after a one-time, lifetime membership fee of $89 CAD. A limited number of $40 CAD sessions with student interns are also offered. Annual household income must be below $140,000 CAD.",
+    "url": "https://openpathcollective.org/pricing-and-eligibility-for-affordable-therapy/",
+    "link_label": "Open Path Collective: Eligibility & Pricing",
+    "verified_on": "https://openpathcollective.org/pricing-and-eligibility-for-affordable-therapy/ (CA values read from the page HTML) ; https://openpathcollective.org/open-path-therapists/faq/ ('one-time, lifetime membership fee of $89 CAD')"
+   }
+  ],
+  "notes": "CHANGES: (1) Kids Help Phone: removed the blanket 'confidential and anonymous'. KHP's text FAQ says texting is 'confidential but not anonymous'; only the phone line is described as anonymous. Added phone languages from kidshelpphone.ca/call. Fixed verified_on: the Indigenous keywords and chat hours come from kidshelpphone.ca, not Canada.ca. (2) 9-8-8: re-verified, no content change. Added 988.ca/about (quote, CAMH, funding) and the 2023 news release (English and French) to verified_on. (3) Hope for Wellness: re-verified; added Canada.ca as the source for languages, since hopeforwellness.ca does not list them. (4) Step 1 (OSP): reworded the 'other regions' sentence to what CAMH's page actually says (it links to Ontario Health's OSP page). The self-referral detail for other regions is confirmed only by ontariohealth.ca search snippets. (5) Step 2 (BounceBack): added the target conditions and delivery method; added cmha.ca to verified_on. (6) Step 3: ConnexOntario is NOT on the Canada.ca page. Its details (1-866-531-2600, text CONNEX to 247247, free, 24/7) are now verified on connexontario.ca and verified_on is fixed. Added Counselling Alberta's phone number and 'same-day appointments' (Canada.ca). (7) Step 4 (CPA): fetched the CPA page directly. Removed 'see a family doctor or walk-in clinic for a referral', which the page does not say. Added 'social agency' to the list of covered settings. (8) Step 5 (Open Path): added verified eligibility (household income below $140,000 CAD, must lack adequate coverage) and the $40 CAD student-intern rate. (9) Notes: Talk Suicide redirect and Wellness Together closure re-verified. OTHER NOTES: 9-8-8: Suicide Crisis Helpline launched November 30, 2023 (Government of Canada announcement: https://www.canada.ca/en/public-health/news/2023/11/9-8-8-suicide-crisis-helpline.html). It is available by phone and text in English and French and 'builds on Talk Suicide Canada's model'. talksuicide.ca now redirects (HTTP 301) to 988.ca, so do not list the old 1-833-456-4566 number. Wellness Together Canada, the PocketWell app and their free counselling/text lines (including the old WELLNESS text to 741741) closed April 3, 2024; Health Canada announced this in February 2024. wellnesstogether.ca now redirects to a Stepped Care Solutions retrospective, so do not list them. 9-8-8 does not replace those services; people are pointed to Canada.ca/mental-health. Ontario Health's OSP pages and ontario.ca's 'Find mental health support' page returned 403 to automated fetching. BounceBack availability and eligibility vary by province, so check the provincial site."
+ },
+ {
+  "country": "United Kingdom",
+  "emergency_number": "999. Call 999 or go to A&E now if someone's life is at risk, for example after serious self-harm or an overdose, or if you can't keep yourself or someone else safe. For urgent help that isn't an emergency, see NHS 111 below.",
+  "emergency_source": "https://www.nhs.uk/nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health/ (NHS page, last reviewed 23 October 2026, checked 20 December 2026)",
+  "crisis_lines": [
+   {
+    "name": "Samaritans",
+    "phone": "116 123",
+    "text": "",
+    "hours": "Open 24 hours a day, any time, day or night",
+    "who_for": "Anyone, about anything troubling them. The same number works across the UK and Ireland. Free from landlines and mobiles, including pay-as-you-go, and the number won't show on your phone bill.",
+    "url": "https://www.samaritans.org/",
+    "verified_on": "https://www.samaritans.org/how-we-can-help/contact-samaritan/talk-us-phone/",
+    "confidence": "verified"
+   },
+   {
+    "name": "Shout (text line)",
+    "phone": "",
+    "text": "To start a conversation, text the word 'Shout' to 85258",
+    "hours": "24/7",
+    "who_for": "Anyone in the UK who needs support. Free and confidential. The official page doesn't mention WhatsApp.",
+    "url": "https://giveusashout.org/",
+    "verified_on": "https://giveusashout.org/get-help/",
+    "confidence": "verified"
+   },
+   {
+    "name": "NHS 111 urgent mental health option (England, Wales, Scotland)",
+    "phone": "111",
+    "text": "",
+    "hours": "24 hours, every day",
+    "who_for": "Anyone needing urgent mental health help who isn't in immediate danger. England: 'call 111 and select the mental health option' (nhs.uk). Wales: 'call 111 and press OPTION 2'. In Wales it is free from landlines and mobiles even with no credit, covers all ages and all of Wales, and calls in Welsh are welcome (gov.wales). Scotland: call 111 for the 24/7 NHS 24 Mental Health Hub, for anyone in Scotland needing urgent mental health support or in distress (gov.scot, 18 February 2026). Not for Northern Ireland: use Lifeline there.",
+    "url": "https://www.nhs.uk/nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health/",
+    "verified_on": "https://www.nhs.uk/nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health/ ; https://www.gov.wales/nhs-111-press-2 ; https://www.gov.scot/news/round-the-clock-mental-health-support/ ; 24-hour hours for England from https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/help-for-suicidal-thoughts/",
+    "confidence": "verified"
+   },
+   {
+    "name": "Lifeline (Northern Ireland crisis helpline)",
+    "phone": "0808 808 8000 (Textphone 18001 0808 808 8000; also reachable through the Relay UK app and the SignVideo app)",
+    "text": "",
+    "hours": "24 hours a day, 7 days a week, every day of the year",
+    "who_for": "Anyone in Northern Ireland who is struggling to cope, in crisis or despair, or feeling suicidal. You don't need to be at immediate risk to call, and family, friends or colleagues can call if they're worried about someone. Free from mobiles and landlines. You speak to a qualified counsellor. Free interpreting is available if you tell the counsellor at the start of the call.",
+    "url": "https://www.lifelinehelpline.info",
+    "verified_on": "https://publichealth.hscni.net/sites/default/files/2025-03/Lifeline%20Info%20Leaflet%20A5%206pp%2003_25%20final.pdf (official Public Health Agency leaflet dated 03/25; text extracted and read) ; https://www.nidirect.gov.uk/articles/mental-health-emergency-if-youre-crisis-or-despair (0808 808 8000, 'open 24 hours every day')",
+    "confidence": "verified"
+   }
+  ],
+  "therapist_steps": [
+   {
+    "text": "England: refer yourself to NHS Talking Therapies, a free NHS service. You don't need a GP referral or a diagnosis. It covers panic attacks, phobias including agoraphobia, worry, OCD and PTSD, and is for ages 18+ (16 or 17 in some areas). You enter your GP surgery name so they can find your local service. The service then contacts you and tells you how long you may wait. You may be offered CBT-based guided self-help first.",
+    "url": "https://www.nhs.uk/nhs-services/mental-health-services/find-nhs-talking-therapies-for-anxiety-and-depression/",
+    "link_label": "Find NHS Talking Therapies (self-referral, England)",
+    "verified_on": "https://www.nhs.uk/nhs-services/mental-health-services/find-nhs-talking-therapies-for-anxiety-and-depression/ ; https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/talking-therapies-and-counselling/nhs-talking-therapies/ ; 'free' from https://www.england.nhs.uk/mental-health/adults/nhs-talking-therapies/ (seen in search results; the page didn't load)"
+   },
+   {
+    "text": "Anywhere in the UK, you can book a GP appointment. A GP can give advice, help you find what's available in your area and refer you. In Northern Ireland there is no England-style self-referral: nidirect says assessments usually start with your doctor, who may treat you or refer you to mental health services. Lifeline (0808 808 8000) may also offer a course of short-term counselling by phone, online or in person.",
+    "url": "https://www.nidirect.gov.uk/articles/mental-health-services",
+    "link_label": "nidirect: how to get mental health services in Northern Ireland",
+    "verified_on": "https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/talking-therapies-and-counselling/nhs-talking-therapies/ ; https://www.nidirect.gov.uk/articles/mental-health-services ; Lifeline counselling from the PHA Lifeline leaflet (03/25)"
+   },
+   {
+    "text": "Scotland: refer yourself to Living Life, a free NHS 24 phone service using CBT-based techniques. It is for people in Scotland aged 16+ with low mood, mild to moderate depression or anxiety. Call 0800 328 9655 on a weekday for an assessment. NHS listings disagree on the hours (some say 9am to 9pm, others 1pm to 9pm), so calling between 1pm and 9pm, Monday to Friday, is safest.",
+    "url": "https://www.nhshighland.scot.nhs.uk/signposts/mental-health-and-wellbeing/living-life/",
+    "link_label": "Living Life (NHS 24) via NHS Highland",
+    "verified_on": "https://www.nhshighland.scot.nhs.uk/signposts/mental-health-and-wellbeing/living-life/ (9am to 9pm) ; https://apps.nhslothian.scot/refhelp/guidelines/mentalhealthadult/mentalhealthpsychologyotherservices/telephonebasedcbtliving-life/ (1pm to 9pm, self-referral accepted, aged over 16 living in Scotland)"
+   },
+   {
+    "text": "Wales: sign up for SilverCloud, a free online CBT-based service through NHS Wales. It is for anyone aged 16+ who lives in Wales or is registered with a Welsh GP. You don't need a GP referral and there's no waiting list. You choose one programme (covering mild to moderate anxiety, depression, stress, sleep and more) and work through it over 12 weeks, with written feedback from an NHS supporter.",
+    "url": "https://bcuhb.nhs.wales/health-advice/silvercloud-free-online-mental-health-therapy/",
+    "link_label": "SilverCloud free online therapy (NHS Wales)",
+    "verified_on": "https://bcuhb.nhs.wales/health-advice/silvercloud-free-online-mental-health-therapy/ ; https://pthb.nhs.wales/news/health-board-news/silvercloud-myths-and-misconceptions-busted/ (published 29/08/2025: 16+, free, no waiting list)"
+   },
+   {
+    "text": "Ask whether your employer, university or a local charity offers free talking therapy. The NHS says talking therapies are sometimes available free this way.",
+    "url": "https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/talking-therapies-and-counselling/nhs-talking-therapies/",
+    "link_label": "NHS: other ways to get talking therapy",
+    "verified_on": "https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/talking-therapies-and-counselling/nhs-talking-therapies/"
+   }
+  ],
+  "notes": "CHANGES: (1) Emergency number: removed the unverified 'ask for an ambulance' wording and used the NHS page's wording (call 999 or go to A&E if someone's life is at risk or they can't keep themselves or someone else safe). (2) Samaritans: changed the hours wording to match the official page ('Open 24 hours a day', 'any time, day or night'). The number was confirmed with no change. (3) Shout: changed the text field to the exact official wording. No other change. (4) NHS 111: all details re-confirmed against nhs.uk, gov.wales and gov.scot. The only change was a light rewording for Scotland. (5) Lifeline: re-confirmed by reading the PHA leaflet text and the nidirect crisis page. That page loaded, which corrects the earlier note saying nidirect blocked access. Added nidirect to verified_on, added free interpreting, and added that colleagues can call too. (6) NHS Talking Therapies step: removed 'usually within a few weeks', which no nhs.uk page says. The page only says the service contacts you and tells you the expected wait. Changed 'Guided self-help or CBT is often offered first' to 'may be offered CBT-based guided self-help first'. Added 'no diagnosis needed' and 'panic attacks'. The nhs.uk pages don't use the word 'free'; that comes from the england.nhs.uk page, seen only in search results. (7) GP step: removed 'check for other causes' (not on the cited page). The Northern Ireland wording now follows nidirect, and the step says self-referral doesn't exist there. Lifeline counselling changed from 'can offer' to 'may offer', as the leaflet says. Link changed to nidirect. (8) Living Life: hours genuinely conflict between official NHS pages. NHS Highland says 9am to 9pm, and search results show NHS 24 and NHS inform saying the same, but I couldn't load those pages. NHS Lothian RefHelp says 1pm to 9pm. The step now advises weekdays 1pm to 9pm, when every listing says it's open. (9) SilverCloud Wales: added the 16+ age limit, the 'living in Wales or registered with a Welsh GP' rule and 'no waiting list' (Powys THB, 29/08/2025), plus that source. (10) Free-therapy step: removed 'often faster than waiting lists' and 'college', which the NHS page doesn't say. (11) Notes: added that the Samaritans UK email service closed on 30 September 2026 (samaritans.org/how-we-can-help/email-service-closing/), so don't show an email address. Breathing Space hours were re-confirmed. CALM webchat now comes with a source. OTHER NOTES: CLOSED: Papyrus (Prevention of Young Suicide) went into administration on 7 September 2026, and HOPELINE247 (HopeLine24/7) is no longer operating. Both facts were re-confirmed on the administrators' page (https://opusllp.com/restructuring-insolvency/case-papyrus-in-administration/) and in the NHS SWYPFT notice of 11 September 2026 (https://www.southwestyorkshire.nhs.uk/2026/09/11/closure-of-papyrus-prevention-of-young-suicide/). Remove 0800 068 4141 and the Papyrus text and email from the app. The current NHS suicidal-thoughts page doesn't list Papyrus. Samaritans webchat: the contact page said 'Online chat isn't open right now' and that chat isn't available all day (checked 20 December 2026), so don't present it as always available. The Samaritans Welsh Language Line is 0808 164 0123: free, every day 7pm to 11pm (confirmed on the Samaritans Wales contact page). A paid number, 0330 094 5717, is for phone systems that block 116 123; local call charges apply and it shows on your bill. Other lines that didn't fit the 4-line limit: CALM, 0800 58 58 58, 5pm to midnight every day (nhs.uk). CALM's own site also offers webchat and WhatsApp, seen only in search results because thecalmzone.net blocked fetching. Breathing Space (Scotland, over 16s): 0800 83 85 87, Monday to Thursday 6pm to 2am and Friday 6pm to Monday 6am, with webchat at the same hours (breathingspace.scot). Childline: 0800 1111, for under-19s (nhs.uk). SOS Silence of Suicide: 0808 115 1505, 8pm to midnight Saturday, Sunday and Monday (nhs.uk). NHS 111's mental health option doesn't cover Northern Ireland, so use Lifeline there. NHS Talking Therapies self-referral is England-only. nhsinform.scot, nhs24.scot, careinfoscotland.scot and lifelinehelpline.info blocked automated fetching. Scottish and NI details were confirmed through gov.scot, NHS Highland, NHS Lothian, breathingspace.scot, nidirect and the PHA leaflet."
+ },
+ {
+  "country": "Ireland",
+  "emergency_number": "112 or 999 (or go to your nearest emergency department)",
+  "emergency_source": "https://www2.hse.ie/mental-health/services-support/get-urgent-help/ (HSE, last reviewed 28/05/2025, checked 20 December 2026)",
+  "crisis_lines": [
+   {
+    "name": "Pieta",
+    "phone": "Freephone 1800 247 247",
+    "text": "Text HELP to 51444 (standard text message rates apply)",
+    "hours": "24/7, including Christmas Day and New Year's Day",
+    "who_for": "People thinking about suicide, people who self-harm, people bereaved by suicide, and anyone worried about someone. You talk to a qualified therapist by phone or text.",
+    "url": "https://www.pieta.ie/",
+    "verified_on": "https://www.pieta.ie/ ; https://www.pieta.ie/how-we-can-help/ ; https://www2.hse.ie/mental-health/services-support/supports-services/",
+    "confidence": "verified"
+   },
+   {
+    "name": "Samaritans (Ireland)",
+    "phone": "116 123",
+    "text": "",
+    "hours": "24 hours a day, any time, day or night",
+    "who_for": "Anyone, about anything. Free from any phone, confidential and non-judgemental, and the number won't show on your phone bill. The same number serves the UK and Ireland.",
+    "url": "https://www.samaritans.org/ireland/",
+    "verified_on": "https://www.samaritans.org/ireland/how-we-can-help/contact-samaritan/ ; https://www2.hse.ie/mental-health/services-support/get-urgent-help/",
+    "confidence": "verified"
+   },
+   {
+    "name": "Text About It (50808), run by spunout and funded by the HSE",
+    "phone": "",
+    "text": "Text HELLO to 50808 (free). The HSE says 'Free-text: HELLO to 50808', and the site's own text and WhatsApp buttons pre-fill HELLO. The site's visible text also says 'Text TALK to 50808 to begin'. Free on WhatsApp: +353 86 180 4253 (the site's link is wa.me/353861804253). Customers of 48, An Post and Clear Mobile can text 086 1800 280 (standard SMS charges may apply).",
+    "hours": "24/7",
+    "who_for": "Anyone who wants to talk about any issue, from a calming chat to immediate crisis support. Free and anonymous, with trained volunteers.",
+    "url": "https://www.textaboutit.ie/",
+    "verified_on": "https://www.textaboutit.ie/ ; https://www2.hse.ie/mental-health/services-support/get-urgent-help/",
+    "confidence": "verified"
+   }
+  ],
+  "therapist_steps": [
+   {
+    "text": "See your GP first. They can refer you to HSE services: Counselling in Primary Care (CIPC), Primary Care Psychology, or SilverCloud. CIPC is free for people aged 18+ with a medical card, with up to 8 sessions depending on need. After a referral you must contact your local CIPC office within 2 weeks to confirm (offices open 9am to 5pm, Monday to Friday). SilverCloud is guided online CBT, usually done over 6 to 8 weeks. It needs a referral from a GP, CIPC, Primary Care Psychology, a community mental health team or Jigsaw.",
+    "url": "https://www2.hse.ie/mental-health/services-support/talk-therapy/get/",
+    "link_label": "HSE: ways to get talk therapy",
+    "verified_on": "https://www2.hse.ie/mental-health/services-support/ncs/cipc/ (last reviewed 14/08/2026) ; https://www2.hse.ie/mental-health/services-support/silvercloud-cbt/ (last reviewed 28/08/2025) ; https://www2.hse.ie/mental-health/services-support/talk-therapy/get/ (last reviewed 28/08/2025)"
+   },
+   {
+    "text": "Turn2Me offers 6 free counselling sessions to all Irish residents aged 18+, plus free online support groups. You sign up online. The HSE lists it as 'free online talk therapy for adults'.",
+    "url": "https://turn2me.ie/",
+    "link_label": "Turn2Me free online counselling",
+    "verified_on": "https://turn2me.ie/ ; https://www2.hse.ie/mental-health/services-support/talk-therapy/get/"
+   },
+   {
+    "text": "If you're aged 12 to 25, Jigsaw offers free support: one-to-one text chats with a therapist, group chat, email support, courses and talk therapy. The HSE lists live chat hours as Monday and Wednesday 1pm to 4.30pm, and Thursday 2pm to 7.30pm.",
+    "url": "https://jigsaw.ie/",
+    "link_label": "Jigsaw (ages 12-25)",
+    "verified_on": "https://www2.hse.ie/mental-health/services-support/talk-therapy/get/ ; https://jigsaw.ie/"
+   },
+   {
+    "text": "Check for free therapy through your school, college or university, your employer's employee assistance programme, or your health insurance. Aware supports people with anxiety and mood difficulties (support line 1800 80 48 48, Monday to Sunday 10am to 10pm). Men can get 6 free therapy sessions through MyMind with a code from their GP.",
+    "url": "https://www2.hse.ie/mental-health/services-support/talk-therapy/get/",
+    "link_label": "HSE: free and low-cost talk therapy options",
+    "verified_on": "https://www2.hse.ie/mental-health/services-support/talk-therapy/get/ ; Aware hours also on https://www2.hse.ie/mental-health/services-support/supports-services/"
+   },
+   {
+    "text": "Low-cost paid options: MyMind needs no referral, says it runs without waiting lists, and charges on a sliding scale. The HSE gives typical prices per session of €30–€60 with a trainee counsellor and €30–€70 with a low-cost therapy organisation, compared with €60–€100 for a private counsellor and €90–€180 for a private psychologist. Choose someone registered with a professional body the HSE names: PSI, IACP, the Irish Council for Psychotherapy, IAHIP or the Family Therapy Association of Ireland.",
+    "url": "https://www2.hse.ie/mental-health/services-support/talk-therapy/private-therapy/",
+    "link_label": "HSE: private and low-cost therapy costs and directories",
+    "verified_on": "https://www2.hse.ie/mental-health/services-support/talk-therapy/private-therapy/ (last reviewed 28/08/2025) ; https://mymind.org/ ; https://www2.hse.ie/mental-health/services-support/talk-therapy/get/"
+   }
+  ],
+  "notes": "CHANGES: (1) Emergency number: re-confirmed, no change. (2) Pieta: number, text and hours re-confirmed. The who_for wording now follows the official 'Talk to a qualified therapist by phone or text' (pieta.ie/how-we-can-help). Added that source. (3) Samaritans Ireland: changed the hours wording to match the official page and added that the number won't show on your bill. (4) Text About It: the lead keyword is now HELLO, not TALK. HELLO is used by the HSE, the site's own meta description ('Text Hello to 50808 to begin') and every SMS and WhatsApp button on the site; the visible homepage text says TALK, and both are shown. Numbers re-confirmed: 50808, WhatsApp +353 86 180 4253, and 086 1800 280 for 48, An Post and Clear Mobile. (5) GP/CIPC step: dropped the word 'free' for Primary Care Psychology and SilverCloud, because the HSE pages don't state a cost (CIPC is confirmed free for medical card holders). Added CIPC office hours. SilverCloud's 6 to 8 weeks and the list of who can refer were re-confirmed. (6) Turn2Me: re-confirmed (6 free sessions, Irish residents 18+), no change. (7) Jigsaw: added the HSE live chat hours. (8) Aware and MyMind code step: re-confirmed. Changed 'college or university' to 'school, college or university', as the HSE says. (9) Low-cost step: changed 'no waiting list requirement', which was garbled, to 'MyMind says it runs without waiting lists and charges on a sliding scale' (mymind.org). Added the HSE's €90–€180 private psychologist price. Added the Family Therapy Association of Ireland, the fifth body on the HSE list. OTHER NOTES: CORU's statutory registers for counsellors and psychotherapists are still not open, with no date set (coru.ie FAQ B, checked 20 December 2026). So membership of a professional body is the main check for counsellors for now. Text About It: the site's page code contains an old announcement saying 'WE cannot receive messages via 50808 right now, please use 086 1800 280 or whatsapp', but it is switched off and not shown to visitors (showAnnouncementBar false). It suggests 086 1800 280 and WhatsApp are the fallbacks if 50808 has an outage. HSE YourMentalHealth Information Line: Freephone 1800 111 888, open anytime, but it's an information line, not counselling. Samaritans webchat showed as closed when checked (20 December 2026); the 116 123 phone line is unaffected. The UK Samaritans email service closed on 30 September 2026. The HSE still lists jo@samaritans.ie (page reviewed 28/05/2025), but I couldn't confirm it still works, so don't show it. Helplink Mental Health (counselling in Galway, Mayo and online): the question text of HSE PQ 38095/26 (about.hse.ie) confirms liquidation proceedings were due to start on 5 June 2026. Neither the answer nor the outcome could be confirmed, so it is not included. I found no reports of MyMind closing; its site is live and lists only Christmas office closure dates. CIPC is only for medical card holders. People without one can use Turn2Me, Jigsaw (if 25 or under), school, college or employer services, health insurance, or low-cost providers. Childline (under-18s in Ireland): Freephone 1800 66 66 66 (HSE urgent help page). If anyone is at immediate risk, the HSE says to call 112 or 999, or go to the emergency department."
+ },
+ {
+  "country": "Australia",
+  "emergency_number": "000 (Triple Zero) for police, fire and ambulance. Calls are free from any phone. If you have a hearing or speech impairment, use 106 from a TTY (teletypewriter). You cannot reach emergency services by SMS from a mobile phone.",
+  "emergency_source": "https://www.sa.gov.au/topics/emergencies-and-safety/emergency-phone-numbers (SA Government, SAFECOM, page last updated 6 October 2026: covers Triple Zero (000), free calls, and Teletype 106). https://www.qld.gov.au/emergency/emergencies-services/assistance/triple-000 (Queensland Government: 'You cannot contact emergency services by text message (SMS) from your mobile phone'; 106 works through a TTY). Lifeline's crisis page also says 'If life is in danger, call Triple Zero (000)'.",
+  "crisis_lines": [
+   {
+    "name": "Lifeline Australia",
+    "phone": "13 11 14",
+    "text": "Text 0477 13 11 14 (Available 24/7). One-to-one online chat via 'Chat now' on lifeline.org.au, also 24/7",
+    "hours": "24/7 for call, text and chat",
+    "who_for": "Any person in Australia who is thinking about suicide, in emotional distress, or caring for someone in crisis. Free and confidential",
+    "url": "https://www.lifeline.org.au/get-help/services/crisis-support",
+    "verified_on": "https://www.lifeline.org.au/get-help/services/crisis-support",
+    "confidence": "verified"
+   },
+   {
+    "name": "Beyond Blue Support Service",
+    "phone": "1300 22 4636",
+    "text": "Webchat Support Service, 24/7, on beyondblue.org.au (no SMS option listed)",
+    "hours": "Phone 24/7 ('any time of day or night'). Webchat 24/7",
+    "who_for": "Everyone in Australia. Free and confidential, though the page notes 'local call costs apply'. TTY, speech relay and interpreter (TIS 13 14 50) options are listed",
+    "url": "https://www.beyondblue.org.au/get-support/talk-to-a-counsellor",
+    "verified_on": "https://www.beyondblue.org.au/get-support/talk-to-a-counsellor",
+    "confidence": "verified"
+   },
+   {
+    "name": "Suicide Call Back Service",
+    "phone": "1300 659 467",
+    "text": "Online chat and video counselling on suicidecallbackservice.org.au, 'any time, day or night' (no SMS option listed)",
+    "hours": "24 hours a day, 7 days a week",
+    "who_for": "People at risk of suicide, people worried about someone at risk, people bereaved by suicide, and people with emotional or mental health issues, anywhere in Australia. Free professional counselling",
+    "url": "https://www.suicidecallbackservice.org.au/",
+    "verified_on": "https://www.suicidecallbackservice.org.au/",
+    "confidence": "verified"
+   },
+   {
+    "name": "13YARN",
+    "phone": "13 92 76",
+    "text": "Text 0447 13 92 76, 4pm to midnight AEDT. You can also type online with them on 13yarn.org.au, 4pm to midnight AEDT",
+    "hours": "Phone 24/7. Text and online typing daily 4pm to midnight AEDT",
+    "who_for": "Aboriginal and Torres Strait Islander peoples anywhere in Australia. Crisis supporters are Aboriginal and/or Torres Strait Islander people. Free and confidential",
+    "url": "https://www.13yarn.org.au/",
+    "verified_on": "https://www.13yarn.org.au/",
+    "confidence": "verified"
+   },
+   {
+    "name": "Kids Helpline",
+    "phone": "1800 55 1800",
+    "text": "Webchat on kidshelpline.com.au, 24/7",
+    "hours": "24/7 for phone and webchat",
+    "who_for": "Young people aged 5 to 25 anywhere in Australia. Free, private and confidential. Callers over 25 are referred to adult services",
+    "url": "https://kidshelpline.com.au/",
+    "verified_on": "https://kidshelpline.com.au/about/faqs (age 5 to 25, 24/7 phone and webchat) and https://kidshelpline.com.au/ (number and 24/7)",
+    "confidence": "verified"
+   }
+  ],
+  "therapist_steps": [
+   {
+    "text": "Start free with no referral. Call Medicare Mental Health on 1800 595 212 (8:30am to 5pm weekdays, not public holidays) to be linked to local services. Or sign up for Medicare Mental Health Check In: free programs of about 6 weeks that you do on your own or with a practitioner by phone or video, including 'Managing worries' and 'Facing your fears'. It is for people 16 and over who live in, and are currently in, Australia, and needs no referral or diagnosis.",
+    "url": "https://www.medicarementalhealthcheckin.gov.au/",
+    "link_label": "Medicare Mental Health Check In",
+    "verified_on": "https://www.medicarementalhealthcheckin.gov.au/"
+   },
+   {
+    "text": "Medicare Mental Health Centres are welcoming places where anyone can get free, confidential mental health information, services and support. You do not need an appointment or a referral for any of Medicare Mental Health's free services. The 1800 595 212 line can help you find local services, including your nearest centre.",
+    "url": "https://www.medicarementalhealth.gov.au/",
+    "link_label": "Medicare Mental Health",
+    "verified_on": "https://www.healthdirect.gov.au/partners/medicare-mental-health"
+   },
+   {
+    "text": "For subsidised therapy, book a longer appointment with your regular GP and ask for a Mental Health Treatment Plan and a written referral (the plan on its own does not count as a referral). For plans and referrals dated from 1 November 2025, Medicare only pays if they come from a GP at your MyMedicare-registered practice or from your usual medical practitioner. Medicare then subsidises up to 10 individual and up to 10 group sessions per calendar year. The first course is at most 6 individual sessions, then a review. Providers set their own fees and Medicare usually covers only part of the cost, so ask about the out-of-pocket gap before you book.",
+    "url": "https://www.healthdirect.gov.au/healthcare-and-services/mental-health/mental-health-treatment-plan",
+    "link_label": "Mental health treatment plans (healthdirect)",
+    "verified_on": "https://www9.health.gov.au/mbs/fullDisplay.cfm?type=note&qt=NoteID&q=MN.6.3 (10+10 cap, 6-session first course, MyMedicare/usual practitioner rule, plan is not a referral); https://www.healthdirect.gov.au/healthcare-and-services/mental-health/mental-health-treatment-plan (longer appointment, fees, last reviewed July 2025); 1 November 2025 start date from the MBS Online factsheet 'MBS changes to the Better Access Initiative' (seen via search index)"
+   },
+   {
+    "text": "If you are 12 to 25, headspace centres offer doctors, psychologists, counsellors and other workers, and services are 'either free or have a low cost'. eheadspace is free online and phone support on 1800 650 890, open 3pm to 10pm local time, 365 days a year. It does not offer crisis support.",
+    "url": "https://headspace.org.au/",
+    "link_label": "headspace",
+    "verified_on": "https://www.healthdirect.gov.au/partners/headspace (age range, cost, eheadspace number and hours); https://www.lifeline.org.au/get-help/national-services/headspace ('eheadspace does not offer crisis support', 3pm to 10pm local time)"
+   }
+  ],
+  "notes": "CHANGES: (1) Emergency: added a Queensland Government source for the 'no SMS to emergency services' statement, because the SA page does not say it. The 106 wording now says it works from a TTY, matching both government pages. (2) Lifeline: the URL now goes to the page the old one redirects to (/get-help/services/crisis-support). The number, text line and 24/7 hours were re-confirmed. (3) 13YARN: added the text number 0447 13 92 76 (4pm to midnight AEDT), which appears on 13yarn.org.au. The earlier entry said no text number was shown. (4) Added Kids Helpline (1800 55 1800, phone and webchat 24/7) as a crisis line. Its FAQ page states the age range: 5 to 25. (5) Therapist step 2: reworded to match healthdirect, which says no appointment or referral is needed for any of Medicare Mental Health's free services. Healthdirect links centres to health.gov.au, which blocks automated fetching. (6) Therapist step 3: the healthdirect URL now goes to its redirect target. Every number was re-confirmed against MBS note MN.6.3. Note that the healthdirect page (last reviewed July 2025) does not mention the MyMedicare rule. (7) Therapist step 4: 'not a crisis service' now cites Lifeline's official headspace page ('eheadspace does not offer crisis support'). headspace.org.au timed out and could not be read directly. (8) Notes: corrected the Check In launch detail. Re-confirmed with no change: Beyond Blue and Suicide Call Back Service numbers and hours; Check In eligibility (16+, in Australia, no referral or diagnosis, about 6 weeks, phone/video practitioner option); 1800 595 212 hours.\n\nOTHER NOTES: (a) Better Access was redesigned on 1 Nov 2025. Mental Health Treatment Plans, referrals and reviews dated from then must come from a GP at the patient's MyMedicare practice or from their usual medical practitioner. Earlier referrals stay valid until their services are used. The cap is 10 individual and 10 group sessions per calendar year. (b) Medicare Mental Health Check In: health.gov.au news (seen only via search, because the site blocks fetching) says the website went live on 1 Jan 2026, guided phone/video support began on 30 Mar 2026, and self-guided modules followed later in 2026. The official site now shows both options. The old domain mentalhealthcheckin.gov.au redirects to medicarementalhealthcheckin.gov.au (confirmed). (c) eheadspace hours are now 3pm to 10pm local time. Search-indexed headspace pages give the change date as 28 July 2025, so older listings showing 9am to 1am are out of date. (d) Lifeline's text line (0477 13 11 14) is 24/7 on Lifeline's own pages. (e) Text-to-000 is not available to the public. Search results show the Triple Zero Custodian tested direct SMS in a simulated environment in 2026, with no public access. (f) health.gov.au, medicarementalhealth.gov.au, acma.gov.au, infrastructure.gov.au and the minister's site blocked automated fetching, and headspace.org.au timed out. Facts were checked through MBS Online, healthdirect, state government pages and the services' own sites."
+ },
+ {
+  "country": "New Zealand",
+  "emergency_number": "111 for Police, Fire and Ambulance. 111 TXT is only for people who are deaf or have a hearing or speech impairment and have registered with Police. Texts sent from unregistered phones will not go through.",
+  "emergency_source": "https://www.police.govt.nz/contact-us/111-police-emergency ('111 is the emergency number for Police, Fire and Ambulance'); https://www.police.govt.nz/111-txt/111-txt-rules ('You must be deaf, hearing or speech impaired' and you must text from a registered phone number, 'otherwise your text won't go through')",
+  "crisis_lines": [
+   {
+    "name": "1737, Need to Talk?",
+    "phone": "1737",
+    "text": "Call or text 1737. The site also says 'text or chat with us at 1737 anytime'",
+    "hours": "24/7",
+    "who_for": "Anyone in New Zealand. Free, confidential brief emotional support from trained counsellors and peer support workers",
+    "url": "https://1737.org.nz/",
+    "verified_on": "https://1737.org.nz/",
+    "confidence": "verified"
+   },
+   {
+    "name": "Anxiety Helpline (Anxiety NZ)",
+    "phone": "0800 269 4389 (0800 ANXIETY)",
+    "text": "",
+    "hours": "24 hours a day, 7 days a week",
+    "who_for": "Anyone currently in New Zealand who is feeling stressed or anxious, plus their families and friends. Free and confidential. Calls are answered by trained volunteers",
+    "url": "https://anxiety.org.nz/helpline",
+    "verified_on": "https://anxiety.org.nz/helpline and https://anxiety.org.nz/; the families-and-friends point is from the Health NZ/Mental Health Foundation directory HE2546 (June 2026)",
+    "confidence": "verified"
+   },
+   {
+    "name": "Youthline",
+    "phone": "0800 376 633",
+    "text": "Free text 234 (24/7). WhatsApp message 09 886 56 96. Webchat on youthline.co.nz (24/7)",
+    "hours": "Phone, text 234 and webchat 24/7. WhatsApp hours are not stated separately",
+    "who_for": "Young people aged 12 to 24 anywhere in New Zealand, and anyone supporting a young person (parents, grandparents, friends, whānau, teachers, coaches). Free and confidential",
+    "url": "https://youthline.co.nz/get-help/helpline/",
+    "verified_on": "https://youthline.co.nz/get-help/helpline/ and https://youthline.co.nz/",
+    "confidence": "verified"
+   },
+   {
+    "name": "Lifeline Aotearoa (including the Suicide Crisis Helpline, 0508 TAUTOKO)",
+    "phone": "0800 543 354 (0800 LIFELINE). Suicide Crisis Helpline: 0508 828 865 (0508 TAUTOKO)",
+    "text": "Free text 4357 (HELP)",
+    "hours": "7am to midnight, seven days a week. NO service between midnight and 7am. This applies to the Helpline, the Suicide Crisis Helpline and text 4357",
+    "who_for": "New Zealanders in distress or crisis. Call 0508 TAUTOKO if you are thinking about suicide. Free and confidential",
+    "url": "https://www.lifeline.org.nz/",
+    "verified_on": "https://www.lifeline.org.nz/about-us/news/lifeline-aotearoa-reduces-operating-hours-due-to-funding-constraints (6 Nov 2025: '7.00am – midnight, seven days per week', applies to all three services). Still in effect per the 4 Dec 2026 Lifeline news item (overnight service after midnight is still affected) and the HE2546 directory (June 2026)",
+    "confidence": "verified"
+   }
+  ],
+  "therapist_steps": [
+   {
+    "text": "Free first step, any time: call or text 1737 to talk with a trained counsellor or peer support worker. It is free, confidential and 24/7, and they can help you work out next steps.",
+    "url": "https://1737.org.nz/",
+    "link_label": "1737 Need to Talk?",
+    "verified_on": "https://1737.org.nz/"
+   },
+   {
+    "text": "Use Health NZ's free wellbeing support services, which help with things like managing anxiety or stress. Anyone can contact them directly with no referral, and you can often be seen without a wait. Youth services cover ages 12 to 24, and there are Kaupapa Māori and Pacific services in many areas. Some general practices also have health improvement practitioners and health coaches, but you must be an enrolled patient there. Use the map on the page to find services near you.",
+    "url": "https://www.healthnz.govt.nz/health-topics/mental-health/where-to-get-help/wellbeing-support",
+    "link_label": "Health NZ Wellbeing support (formerly wellbeingsupport.health.nz)",
+    "verified_on": "https://www.healthnz.govt.nz/health-topics/mental-health/where-to-get-help/wellbeing-support (read directly; last reviewed June 2026, last updated 22 July 2026). wellbeingsupport.health.nz redirects there"
+   },
+   {
+    "text": "Refer yourself to Anxiety NZ for a course of therapy or counselling, or a peer support group, with no doctor's referral needed. Support is in person in Auckland or online anywhere in NZ. Some services are free and others charge a fee because they have no direct government funding, so check the fees and funding options or call 09 846 9776 before you book.",
+    "url": "https://anxiety.org.nz/referrals",
+    "link_label": "Anxiety NZ referrals and self-referral",
+    "verified_on": "https://anxiety.org.nz/referrals and https://anxiety.org.nz/services"
+   },
+   {
+    "text": "While you wait for an appointment, try Just a Thought: free, self-paced online therapy courses for everyone in Aotearoa, including 'Overcoming Panic' and 'Generalised Anxiety'. It is part of the Wise Group.",
+    "url": "https://www.justathought.co.nz/",
+    "link_label": "Just a Thought (free online courses)",
+    "verified_on": "https://www.justathought.co.nz/courses and https://www.justathought.co.nz/about"
+   }
+  ],
+  "notes": "CHANGES: (1) Emergency source: the Police 111 URL now goes to the page it redirects to (/contact-us/111-police-emergency). The unchecked FAQ link was replaced with the official 111 TXT rules page, which supports the registration and eligibility wording. (2) Anxiety Helpline: removed 'including people with panic', which no official page states. Added families and friends (HE2546), trained volunteers, and 'anyone currently in NZ'. verified_on now points to the helpline page. (3) Youthline: corrected the hours. The official site lists text 234 and webchat as 24/7; the earlier entry said their hours were not stated. who_for now uses the helpline page's own wording. The WhatsApp number is unchanged (the site writes it as both '09 886 56 96' and '09 886 5696'). The URL now points to the helpline page. (4) Lifeline Aotearoa: hours re-confirmed. Added the 4 Dec 2026 Lifeline news item as evidence that overnight service is still not back. (5) Therapist step 2: the Health NZ page was read directly this time (last updated 22 July 2026). The step now states what the page says: free, no referral, anyone can contact services directly, youth 12 to 24, GP-based services need enrolment, and roles are 'often' called health improvement practitioners and health coaches. Both claims the earlier version marked as snippet-only are now verified. (6) Therapist step 3 (Anxiety NZ): the earlier version called the clinical services 'free and low-cost'. On the site, that phrase describes the Trust as a whole. The services page says some services are free and others charge a fee. Added self-referral, in person in Auckland or online, and the enquiries number. (7) Therapist step 4: Just a Thought re-confirmed, adding 'free for everyone'. Re-confirmed with no change: 1737 (call or text, 24/7), the 111 description, and the Lifeline numbers.\n\nOTHER NOTES: IMPORTANT: Lifeline Aotearoa, the Suicide Crisis Helpline (0508 828 865) and text 4357 are NOT 24/7. Reduced hours were trialled from 1 March 2025 and made official on 6 Nov 2025 as 7am to midnight daily, with no service from midnight to 7am. Lifeline received $1.2 million in interim government funding on 13 July 2026 (towards one year of service delivery). Its 4 Dec 2026 news still says funding limits affect overnight service after midnight. The app should show 7am to midnight and point users to 1737 (24/7) or the 24/7 Anxiety Helpline and Youthline overnight. The 1737 Peer Support option (call 1737 and choose Peer Support) runs 2pm to 10pm daily, per HE2546 (June 2026). Healthline is 0800 611 116 for general health advice (HE2546). Samaritans (0800 726 666) is in HE2546, but samaritans.org.nz blocked automated fetching, so its hours were not checked directly. Regional mental health crisis team numbers are in the HE2546 directory."
+ },
+ {
+  "country": "India",
+  "emergency_number": "112",
+  "emergency_source": "https://112.gov.in/ (official ERSS site, Ministry of Home Affairs). The site's English text describes 'a single emergency number 112' for police, fire, health and other emergencies, reachable by voice call, SMS, e-mail, panic button/SOS and the free '112 India' app.",
+  "crisis_lines": [
+   {
+    "name": "Tele-MANAS (National Tele Mental Health Programme, Ministry of Health and Family Welfare)",
+    "phone": "14416 or 1-800 891 4416",
+    "text": "",
+    "hours": "24x7",
+    "who_for": "Anyone in India needing mental health support. Trained counsellors answer first and refer callers to mental health professionals when needed. Available in multiple regional languages.",
+    "url": "https://telemanas.mohfw.gov.in/",
+    "verified_on": "https://dghs.mohfw.gov.in/national-mental-health-programme.php",
+    "confidence": "verified"
+   },
+   {
+    "name": "Vandrevala Foundation Crisis Intervention Helpline",
+    "phone": "+91 9999 666 555",
+    "text": "WhatsApp us for Free Mental Health Counselling: +91 9999 666 555",
+    "hours": "24 X 7 X 365",
+    "who_for": "Anyone in India in emotional distress or crisis, including people feeling anxious, depressed, stressed, lonely or suicidal. Free counselling.",
+    "url": "https://vandrevalafoundation.com/free",
+    "verified_on": "https://vandrevalafoundation.com/free",
+    "confidence": "verified"
+   },
+   {
+    "name": "iCALL Psychosocial Helpline (Tata Institute of Social Sciences)",
+    "phone": "9152987821",
+    "text": "Email: icall@tiss.ac.in. iCALL's ReYou web chat line for young people in crisis runs Monday to Friday, 9 am to 9 pm (https://icallhelpline.org/reyou/).",
+    "hours": "Monday to Saturday, 8:00 am to 9:00 pm (not 24/7)",
+    "who_for": "Anyone in emotional or psychological distress, of any age, language, gender or sexual orientation. Free counselling by qualified and trained mental health professionals.",
+    "url": "https://icallhelpline.org/",
+    "verified_on": "https://icallhelpline.org/",
+    "confidence": "verified"
+   }
+  ],
+  "therapist_steps": [
+   {
+    "text": "Call Tele-MANAS on 14416 (or 1-800 891 4416). It is free and runs 24x7. A trained counsellor answers first. If you need more clinical help, they refer you to a mental health professional, who may arrange a video consultation with you. Tele-MANAS also has an official app for Android and iOS.",
+    "url": "https://telemanas.mohfw.gov.in/",
+    "link_label": "Tele-MANAS (MoHFW)",
+    "verified_on": "https://telemanas.mohfw.gov.in/"
+   },
+   {
+    "text": "Go to a government hospital. The District Mental Health Programme is approved in 767 districts. Under it, Primary Health Centres and Community Health Centres offer outpatient mental health care and counselling, and the staffing plan for each CHC includes a clinical psychologist or psychiatric social worker. District hospitals and medical colleges run psychiatry outpatient clinics and have inpatient beds.",
+    "url": "https://dghs.mohfw.gov.in/national-mental-health-programme.php",
+    "link_label": "National Mental Health Programme / DMHP",
+    "verified_on": "https://dghs.mohfw.gov.in/national-mental-health-programme.php"
+   },
+   {
+    "text": "Use iCALL (TISS) for free counselling by phone (9152987821, Monday to Saturday, 8 am to 9 pm) or by email (icall@tiss.ac.in). Qualified mental health professionals do the counselling, and it can be a first step before longer-term therapy.",
+    "url": "https://icallhelpline.org/",
+    "link_label": "iCALL free counselling",
+    "verified_on": "https://icallhelpline.org/"
+   },
+   {
+    "text": "The Vandrevala Foundation offers free counselling by phone and WhatsApp (+91 9999 666 555). Its site also lets you register for free group therapy sessions.",
+    "url": "https://vandrevalafoundation.com/free",
+    "link_label": "Vandrevala Foundation free support",
+    "verified_on": "https://vandrevalafoundation.com/free"
+   }
+  ],
+  "notes": "CHANGES: (1) Therapist step 1: changed the link and verified_on to telemanas.mohfw.gov.in. The site loaded with curl; WebFetch failed on its certificate chain. Its text confirms '1-800 891 4416' and 14416, the 24X7 service, counsellor-first triage with referral to mental health professionals who 'may then schedule a VC', and official Play Store and App Store app links. I removed the claim that Tele-MANAS 'offers e-prescriptions and can link you to in-person care'. The DGHS page lists e-prescriptions and in-person linkages as programme aims, not as services the caller is sure to get. (2) Therapist step 2: 'Each CHC has a clinical psychologist or psychiatric social worker' is now worded as the programme's staffing plan for CHCs, which is how DGHS lists it, and I added that district hospitals have inpatient beds. 767 districts was re-confirmed. (3) iCALL: the number, hours and email were re-confirmed. icall@tiss.ac.in appears next to the main number; older pop-ups on the site also show icall@tiss.edu and a legacy line, 022-25521111, so I did not list those. ReYou hours (Mon-Fri, 9 am-9 pm) were confirmed on the ReYou chat-line page, and I added its URL to the text field. (4) Vandrevala: the outage notice on /free gives no year ('20th and 27th Oct, 8-11 AM IST'), and those dates have passed, so I corrected the note below. (5) The 112 source description was re-checked against 112.gov.in's own English text, with only small wording changes. (6) KIRAN merger re-confirmed on PIB release 2006265 (15 Feb 2024). NOTES: KIRAN (1800-599-0019) was merged into Tele-MANAS. PIB release PRID=2006265 (15 Feb 2024) says KIRAN calls would be diverted to Tele-MANAS for three months and KIRAN then phased out, so do not list 1800-599-0019. The Tele-MANAS site writes the toll-free number as '1-800 891 4416' and DGHS writes it as '1800-89-14416'; both are the same number. iCALL is not 24/7. The Vandrevala /free page shows an undated notice of service disruption on 20 and 27 Oct, 8-11 AM IST, during a system upgrade. Those dates have passed, and its 24 X 7 X 365 status is otherwise unchanged."
+ },
+ {
+  "country": "Malaysia",
+  "emergency_number": "999",
+  "emergency_source": "https://www.malaysia.gov.my/en/topics/mers-999-emergency-line (NG MERS 999 connects the Royal Malaysia Police, Fire and Rescue Department, Ministry of Health, Civil Defence Force and Maritime Enforcement Agency; page updated 13/8/2026)",
+  "crisis_lines": [
+   {
+    "name": "Befrienders Kuala Lumpur",
+    "phone": "+603-7627 2929",
+    "text": "",
+    "hours": "24 hours, every day",
+    "who_for": "Anyone going through something difficult, including loneliness, distress, despair or thoughts of suicide. Free, confidential and non-judgemental.",
+    "url": "https://befrienders.org.my/",
+    "verified_on": "https://befrienders.org.my/contact-us/",
+    "confidence": "verified"
+   },
+   {
+    "name": "Talian Kasih 15999 (KPWKM, operated by Jabatan Kebajikan Masyarakat)",
+    "phone": "15999",
+    "text": "WhatsApp: 019-261 5999",
+    "hours": "24/7",
+    "who_for": "Government helpline offering counselling, welfare and protection support. It is aimed at women, children, the elderly, persons with disabilities and vulnerable groups facing social issues, abuse or family crises. MMHA lists it as a '24-hour Nationwide Helpline & Counselling' service.",
+    "url": "https://www.malaysia.gov.my/en/topics/talian-kasih-15999",
+    "verified_on": "https://www.malaysia.gov.my/en/topics/talian-kasih-15999",
+    "confidence": "verified"
+   },
+   {
+    "name": "Talian HEAL 15555 (Ministry of Health mental health helpline)",
+    "phone": "15555",
+    "text": "",
+    "hours": "8am-12am (midnight), daily, including public holidays (not 24/7)",
+    "who_for": "Anyone with mental health concerns, including emotional distress or suicidal thoughts. Health Ministry counselling officers provide tele-counselling.",
+    "url": "https://befrienders.org.my/get-help/i-need-help-right-now/",
+    "verified_on": "https://befrienders.org.my/get-help/i-need-help-right-now/",
+    "confidence": "likely"
+   }
+  ],
+  "therapist_steps": [
+   {
+    "text": "Start at a government health clinic (Klinik Kesihatan). The Health Ministry says more than 500 family medicine specialists provide mental health services at primary-care level, including at 1,116 klinik kesihatan nationwide. They can assess and treat you and refer you on if needed.",
+    "url": "https://berita.rtm.gov.my/?p=716219",
+    "link_label": "RTM (government news, 25 Oct 2026) on KKM primary mental health care",
+    "verified_on": "https://berita.rtm.gov.my/?p=716219"
+   },
+   {
+    "text": "Try a MENTARI centre, the Health Ministry's community mental health centres. The MENTARI consultation clinic accepts clients without a referral letter if you apply online through the MENTARI portal. It also accepts the usual MOH referrals.",
+    "url": "https://mentari.moh.gov.my/services/",
+    "link_label": "MENTARI (MOH) services",
+    "verified_on": "https://mentari.moh.gov.my/services/"
+   },
+   {
+    "text": "Government hospital psychiatry clinics treat common problems including stress, anxiety and depression. Hospital Kuala Lumpur's psychiatry department is one example; its clinics run on weekdays, 7.30am to 4.30pm. HKL's page does not set out referral rules, so ask your klinik kesihatan or GP how to get referred, or call HKL on 03-26155555.",
+    "url": "https://hkl.moh.gov.my/en/about-us/department/medical-i/medical-directorate/psychiatry",
+    "link_label": "Hospital Kuala Lumpur Psychiatry",
+    "verified_on": "https://hkl.moh.gov.my/en/about-us/department/medical-i/medical-directorate/psychiatry"
+   },
+   {
+    "text": "The Malaysian Mental Health Association (MMHA) offers lower-cost therapy. Sessions with a trainee clinical psychologist or counsellor cost RM50. A registered clinical psychologist or a registered and licensed counsellor costs RM210 for the first session (1.5 hr) and RM180 for later sessions (1 hr). Call +603 2780 6803 (Mon-Fri, 9am-5pm; closed on public holidays).",
+    "url": "https://www.mmha.org.my/find-help",
+    "link_label": "MMHA Find Help / fees",
+    "verified_on": "https://www.mmha.org.my/find-help"
+   }
+  ],
+  "notes": "CHANGES: (1) Talian HEAL: verified_on changed from befrienders.org.my/?p=156 to the Befrienders page I actually loaded, /get-help/i-need-help-right-now/, which lists 'Talian HEAL: 15555 (8am-12am, daily)'. who_for rewritten: I found no source for 'psychological first aid and crisis intervention'. The Star (9 Jul 2026) describes tele-counselling by Health Ministry counselling officers daily from 8am to midnight, including public holidays. Confidence stays 'likely' because moh.gov.my returned HTTP 403 and no MOH page listing HEAL could be read. (2) HKL step: removed the implied referral requirement, because HKL's page does not state one. Added the hospital number (03-26155555) and clinic hours from the page. (3) MMHA step: fees and phone re-confirmed, wording aligned to MMHA ('registered and licensed counsellor'), and noted the line is closed on public holidays. (4) Talian Kasih: re-confirmed on malaysia.gov.my (page updated 11/3/2026) and MMHA; MMHA's description is now quoted exactly. (5) Befrienders KL: re-confirmed (+603-7627 2929, 24 hours daily). Its contact page says DMs and social media messages are not monitored for crisis support and lists only an admin email. (6) Notes corrected: the claim that Talian Kasih's WhatsApp is the only text option was too strong. MMHA's page lists WhatsApp numbers for some regional Befrienders centres (e.g. Penang, 3pm-midnight), but that list carries a Covid-era 'times may vary' caveat and I could not confirm it on befrienders.org.my, so those numbers are not added. (7) NG MERS 999 go-live re-confirmed: The Star, 17 Nov 2025, reports the new system went live and that the 999 voice line is unchanged. NOTES: Talian HEAL 15555 runs 8am to midnight, not 24 hours. Two Star reports dated 22 Oct 2026 say the Health Ministry plans to extend it to 24 hours in phases, but give no start date. I found no report up to 20 Dec 2026 that the 24-hour service has begun. Call charges to 15555 may depend on your telco: MOH said in 2022 that it was working with telcos on free access. Do not list the old Befrienders email (sam@befrienders.org.my) as a crisis channel. Apart from Talian Kasih's WhatsApp, which is a general welfare and counselling line rather than a dedicated suicide line, no verified 24-hour text option was found."
+ },
+ {
+  "country": "Singapore",
+  "emergency_number": "995 (ambulance/fire, SMS 70995); 999 (police, SMS 70999)",
+  "emergency_source": "https://www.scdf.gov.sg/ (Fire / Rescue / Emergency Ambulance 995, SMS 70995) and https://www.police.gov.sg/contact-us (Police Emergency 999, Emergency SMS 70999)",
+  "crisis_lines": [
+   {
+    "name": "Samaritans of Singapore (SOS) 24-hour Hotline",
+    "phone": "1767",
+    "text": "24-hour CareText: 9151 1767 (via WhatsApp)",
+    "hours": "24 hours",
+    "who_for": "Anyone facing a crisis, thinking about suicide, or affected by suicide",
+    "url": "https://www.sos.org.sg/",
+    "verified_on": "https://www.sos.org.sg/wp-content/uploads/2025/09/SOS-Services-Overview.pdf",
+    "confidence": "verified"
+   },
+   {
+    "name": "national mindline 1771 (Ministry of Health)",
+    "phone": "1771",
+    "text": "WhatsApp: +65-6669-1771; webchat at mindline.sg/fsmh",
+    "hours": "24/7 (round-the-clock since 18 June 2025)",
+    "who_for": "Anyone facing emotional or mental health challenges who wants support, or help finding the right care",
+    "url": "https://www.mindline.sg/",
+    "verified_on": "https://www.moh.gov.sg/newsroom/national-mindline-1771-to-provide--round-the-clock-support-for-mental-health/",
+    "confidence": "verified"
+   }
+  ],
+  "therapist_steps": [
+   {
+    "text": "Start with national mindline 1771: call, WhatsApp +65 6669 1771, or use the webchat on mindline.sg. It runs 24 hours, and its counsellors can refer you to suitable services. The 'service wayfinding' tool on mindline.sg also helps you find suitable care.",
+    "url": "https://www.mindline.sg/",
+    "link_label": "mindline.sg",
+    "verified_on": "https://www.mindline.sg/"
+   },
+   {
+    "text": "See a GP in the Mental Health GP Partnership (MHGPP). All Singaporeans, regardless of income, can get CHAS subsidies at participating CHAS GPs for anxiety disorders under the Chronic Disease Management Programme for Mental Illnesses (CDMP-MI), and can use MediSave to pay the rest after subsidies. These GPs are supported by Community Intervention Teams (COMIT), which provide counselling and psychotherapy.",
+    "url": "https://www.moh.gov.sg/seeking-healthcare/find-a-facility-or-service/mental-health-services/for-the-public/",
+    "link_label": "MOH: Mental health services for the public",
+    "verified_on": "https://www.moh.gov.sg/seeking-healthcare/find-a-facility-or-service/mental-health-services/for-the-public/"
+   },
+   {
+    "text": "Go to a polyclinic with mental health services, such as Ang Mo Kio, Bedok, Clementi, Kallang, Tampines, Toa Payoh or Woodlands (MOH has the full list). Teams of family physicians, nurses, psychologists and medical social workers assess and treat mild to moderate conditions, with psychiatrist support from IMH or the public hospitals.",
+    "url": "https://www.moh.gov.sg/seeking-healthcare/find-a-facility-or-service/mental-health-services/for-the-public/",
+    "link_label": "MOH: polyclinics with mental health services",
+    "verified_on": "https://www.moh.gov.sg/seeking-healthcare/find-a-facility-or-service/mental-health-services/for-the-public/"
+   },
+   {
+    "text": "Community teams offer mental health assessment, counselling and psychotherapy: the Youth Integrated Team (YIT) for ages 12-25 and COMIT for ages 18 and above. Young people aged 16-30 can also go to IMH's CHAT, which mindline.sg lists for confidential mental health assessment and support.",
+    "url": "https://www.moh.gov.sg/seeking-healthcare/find-a-facility-or-service/mental-health-services/for-the-public/",
+    "link_label": "MOH: community mental health teams (YIT, COMIT)",
+    "verified_on": "https://www.moh.gov.sg/seeking-healthcare/find-a-facility-or-service/mental-health-services/for-the-public/"
+   }
+  ],
+  "notes": "CHANGES: (1) SOS: verified_on changed from the MSF youth page, which lists 1767 and CareText 9151 1767 but does not state hours, to SOS's own Services Overview PDF (Sept 2025). That PDF states '24-hour Hotline 1767' and '24-hour CareText 9151 1767 (via WhatsApp)'. sos.org.sg itself still returns HTTP 503. (2) mindline text field: the WhatsApp number now matches MOH's format (+65-6669-1771), and step 1 now uses MOH's wording that counsellors refer people to services. (3) MHGPP step: 'MediSave can cover what is left' softened to MOH's wording ('use MediSave to pay for the remaining out-of-pocket expenses after subsidies'), and the scheme is named CDMP-MI. (4) Youth/community step: the link moved from the MSF page to the MOH page, because MSF gives no age ranges; MOH states YIT 12-25 and COMIT 18+. CHAT's 16-30 age range was confirmed on the mindline.sg homepage. I removed the webCHAT claim: search results quote a CHAT notice that webCHAT is unavailable during service enhancements, and the NHG CHAT pages returned HTTP 429, so I could not confirm either way. (5) Polyclinic list re-checked: all seven named polyclinics are on MOH's list (page updated 3 Jul 2026). (6) SCDF changes re-confirmed on scdf.gov.sg. NOTES: IMH retired its Mental Health Helpline 6389 2222 when national mindline 1771 launched on 18 June 2025, and calls were forwarded to 1771 only until 30 Sept 2025, so do not list 6389 2222 (IMH/NHG notice and IMH media statement of 18 Jun 2025). Search snippets also show an undated SOS notice about technical problems with CareText on WhatsApp, which suggests using SOS webchat or calling 1767 instead. I could not open sos.org.sg to check whether that notice is still current. SCDF will stop the 1777 non-emergency ambulance line from 1 Jan 2027 and its hotline 1800 280 0000 from 21 Dec 2026. For emergencies, call 995 or SMS 70995."
+ },
+ {
+  "country": "Philippines",
+  "emergency_number": "911",
+  "emergency_source": "https://calabarzon.dilg.gov.ph/one-number-for-all-emergencies-unified-911-to-launch-nationwide/ (DILG, posted 5 Sept 2025: Unified 911 rollout from 11 Sept 2025, replacing more than 30 local emergency numbers; free, available 24/7, for police, fire, medical and disaster emergencies. Later DILG reports show it operating through 2026.)",
+  "crisis_lines": [
+   {
+    "name": "NCMH Crisis Hotline (National Center for Mental Health, Department of Health)",
+    "phone": "1553 (landline, toll-free); 0919-057-1553 (Smart/TNT); 0917-899-8727 (Globe/TM)",
+    "text": "",
+    "hours": "24/7",
+    "who_for": "Anyone in emotional distress or suicidal crisis who needs immediate counselling. Free.",
+    "url": "https://ncmh.gov.ph/",
+    "verified_on": "https://www.philhealth.gov.ph/news/up/article/2025/news_67ce834b70a58.php",
+    "confidence": "likely"
+   },
+   {
+    "name": "In Touch Crisis Line (In Touch Community Services)",
+    "phone": "+63 2 8893 7603; +63 919 056 0709; +63 917 800 1123; +63 917 108 5412",
+    "text": "",
+    "hours": "24/7",
+    "who_for": "Anyone needing immediate or in-the-moment emotional support. Free and anonymous.",
+    "url": "https://in-touch.org/",
+    "verified_on": "https://in-touch.org/contact/",
+    "confidence": "verified"
+   }
+  ],
+  "therapist_steps": [
+   {
+    "text": "Use PhilHealth's Outpatient Mental Health Package. Members and dependents aged 10 and above get up to Php 9,000 a year for general mental health services and Php 16,000 a year for specialized care. General services are available at accredited rural health units, city or municipal health offices, level 1-2 hospitals and stand-alone mental health clinics; specialized care is at accredited level 2-3 hospitals and DOH specialty centres. Ask your local health centre whether it is accredited.",
+    "url": "https://www.philhealth.gov.ph/news/up/article/2025/news_67ce834b70a58.php",
+    "link_label": "PhilHealth Outpatient Mental Health Package",
+    "verified_on": "https://www.philhealth.gov.ph/news/up/article/2025/news_67ce834b70a58.php"
+   },
+   {
+    "text": "The National Center for Mental Health in Mandaluyong is the DOH's specialty mental health hospital. Its citizen's charter lists outpatient psychiatric consultations by appointment, Monday to Friday, 8 am to 5 pm, and an online consultation option for adults: the registration link opens at 8 am on weekdays and closes when slots fill. You can also call the NCMH Crisis Hotline (1553) for first support.",
+    "url": "https://ncmh.gov.ph/",
+    "link_label": "National Center for Mental Health",
+    "verified_on": "https://web.archive.org/web/20250515004516/https://ncmh.gov.ph/images/pdf/iso/2025-7thEdition-CITIZEN-CHARTER.pdf"
+   },
+   {
+    "text": "In Touch Community Services runs a Subsidized Counseling Program at discounted rates for people who are unemployed, uninsured or cannot afford counselling. To apply, call 02 8893 1893 / 0917-863-1136 / 0998-841-0053 and press 1. You will go through screening and send a letter of appeal.",
+    "url": "https://in-touch.org/counseling-2/",
+    "link_label": "In Touch Subsidized Counseling Program",
+    "verified_on": "https://in-touch.org/counseling-2/"
+   },
+   {
+    "text": "If you are a student or university employee, start with your school's counselling office, which is often free. For example, UP Diliman's PsycServ offers free psychosocial support to UPD students, faculty, REPS and staff, booked through its online appointment form.",
+    "url": "https://mentalhealth.upd.edu.ph/our-units/psycserv",
+    "link_label": "UP Diliman PsycServ (example)",
+    "verified_on": "https://mentalhealth.upd.edu.ph/our-units/psycserv"
+   }
+  ],
+  "notes": "CHANGES: (1) NCMH who_for: replaced 'crisis responders give psychological first aid and can arrange referral', for which I found no source, with PhilHealth's wording ('for immediate counseling'). The numbers are unchanged and confidence stays 'likely'. ncmh.gov.ph and doh.gov.ph still return HTTP 403, and archived NCMH homepage and contact pages show no hotline numbers in text. PhilHealth (2025) confirms 0917-899 8727 and 989-8727 as 24/7 NCMH lines. 1553 and 0919-057-1553 come from DOH statements reported by Philstar Life (26 Dec 2025) and DZRH (Jan 2026). (2) In Touch crisis line: all four numbers re-confirmed, including in the site's tel: links. who_for now says 'free and anonymous' as the site does, and drops 'confidential', which the site does not say. (3) NCMH therapist step: verified_on changed from the archived homepage to NCMH's 2025 Citizen's Charter (7th edition, archived May 2025). It lists adult outpatient psychiatric consultation (Mon-Fri, 8am-5pm, by appointment) and an online adult consultation whose registration link opens at 8 am on weekdays; I added these details. (4) PhilHealth step: amounts and age 10+ re-confirmed. I clarified which facilities offer general vs specialized care, and found no 2026 circular changing the amounts. (5) UPD step: added REPS and the appointment form; free status re-confirmed. (6) 911: the source text now says the rollout began on 11 Sept 2025 (the DILG post of 5 Sept 2025 announced it in advance), and later DILG reports confirm it is operating. NOTES: Sources disagree on whether 1553 works nationwide or only in Luzon. A 2022 Quezon City page and a Jan 2026 DZRH report say nationwide; other listings say Luzon-wide. Mobile users should use the 0917 (Globe/TM) or 0919 (Smart/TNT) numbers. Older numbers still circulate and may be outdated: 989-8727 (still on PhilHealth's 2025 page), 0966-351-4518, 0908-639-2672 and 1800-1888-1553. A Tribune report (14 Nov 2025) says only about 100 doctors were PhilHealth-accredited for the mental health package, so accredited providers may be hard to find. I left out Hopeline (NGF) because its official site redirects to Facebook and I could not confirm its numbers are current. I found no verified text or WhatsApp crisis option; In Touch says its office numbers take calls only, not messages."
+ }
+]

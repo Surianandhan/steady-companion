@@ -1,0 +1,1139 @@
+{
+ "countries": [
+  {
+   "id": "us",
+   "name": "United States",
+   "em": "911"
+  },
+  {
+   "id": "uk",
+   "name": "United Kingdom",
+   "em": "999"
+  },
+  {
+   "id": "ie",
+   "name": "Ireland",
+   "em": "112 or 999"
+  },
+  {
+   "id": "ca",
+   "name": "Canada",
+   "em": "911"
+  },
+  {
+   "id": "au",
+   "name": "Australia",
+   "em": "000 (Triple Zero)"
+  },
+  {
+   "id": "nz",
+   "name": "New Zealand",
+   "em": "111"
+  },
+  {
+   "id": "in",
+   "name": "India",
+   "em": "112"
+  },
+  {
+   "id": "my",
+   "name": "Malaysia",
+   "em": "999"
+  },
+  {
+   "id": "sg",
+   "name": "Singapore",
+   "em": "995 (ambulance) or 999 (police)"
+  },
+  {
+   "id": "ph",
+   "name": "Philippines",
+   "em": "911"
+  },
+  {
+   "id": "other",
+   "name": "Somewhere else",
+   "em": "your local emergency number (112 works in many countries)"
+  }
+ ],
+ "crisis": [
+  {
+   "country": "us",
+   "name": "988 Suicide & Crisis Lifeline",
+   "phone": "988",
+   "text": "Text 988, or chat at 988lifeline.org",
+   "hours": "24/7",
+   "note": "For anyone in emotional distress, not only suicidal thoughts. Free and confidential.",
+   "url": "https://988lifeline.org/"
+  },
+  {
+   "country": "us",
+   "name": "Crisis Text Line",
+   "phone": "",
+   "text": "Text HOME to 741741",
+   "hours": "24/7",
+   "note": "Free and confidential. Message and data rates may apply.",
+   "url": "https://www.crisistextline.org/"
+  },
+  {
+   "country": "ca",
+   "name": "9-8-8 Suicide Crisis Helpline",
+   "phone": "9-8-8",
+   "text": "Text 9-8-8",
+   "hours": "24/7",
+   "note": "In English and French, for anyone thinking about suicide or worried about someone.",
+   "url": "https://988.ca/"
+  },
+  {
+   "country": "ca",
+   "name": "Kids Help Phone",
+   "phone": "1-800-668-6868",
+   "text": "Text CONNECT to 686868",
+   "hours": "24/7",
+   "note": "Ages 5 to 29. Free and confidential.",
+   "url": "https://kidshelpphone.ca/"
+  },
+  {
+   "country": "ca",
+   "name": "Hope for Wellness Help Line",
+   "phone": "1-855-242-3310",
+   "text": "Chat at hopeforwellness.ca",
+   "hours": "24/7",
+   "note": "For Indigenous people across Canada.",
+   "url": "https://www.hopeforwellness.ca/"
+  },
+  {
+   "country": "uk",
+   "name": "Samaritans",
+   "phone": "116 123",
+   "text": "",
+   "hours": "24/7",
+   "note": "Free from any phone, and it won't show on your bill.",
+   "url": "https://www.samaritans.org/"
+  },
+  {
+   "country": "uk",
+   "name": "Shout",
+   "phone": "",
+   "text": "Text SHOUT to 85258",
+   "hours": "24/7",
+   "note": "Free, confidential text support.",
+   "url": "https://giveusashout.org/"
+  },
+  {
+   "country": "uk",
+   "name": "NHS 111, mental health option",
+   "phone": "111",
+   "text": "",
+   "hours": "24/7",
+   "note": "Urgent mental health help in England, Wales and Scotland. Call 111 and choose the mental health option.",
+   "url": "https://www.nhs.uk/nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health/"
+  },
+  {
+   "country": "uk",
+   "name": "Lifeline (Northern Ireland)",
+   "phone": "0808 808 8000",
+   "text": "",
+   "hours": "24/7",
+   "note": "Free crisis counselling for anyone in Northern Ireland.",
+   "url": "https://www.lifelinehelpline.info/"
+  },
+  {
+   "country": "ie",
+   "name": "Pieta",
+   "phone": "1800 247 247",
+   "text": "Text HELP to 51444 (standard rates)",
+   "hours": "24/7",
+   "note": "Free support from a therapist if you're thinking about suicide or self-harm.",
+   "url": "https://www.pieta.ie/"
+  },
+  {
+   "country": "ie",
+   "name": "Samaritans",
+   "phone": "116 123",
+   "text": "",
+   "hours": "24/7",
+   "note": "Free from any phone, and it won't show on your bill.",
+   "url": "https://www.samaritans.org/ireland/"
+  },
+  {
+   "country": "ie",
+   "name": "Text About It",
+   "phone": "",
+   "text": "Text HELLO to 50808",
+   "hours": "24/7",
+   "note": "Free and anonymous, run by spunout and funded by the HSE. Also on WhatsApp.",
+   "url": "https://www.textaboutit.ie/"
+  },
+  {
+   "country": "au",
+   "name": "Lifeline",
+   "phone": "13 11 14",
+   "text": "Text 0477 13 11 14, or chat at lifeline.org.au",
+   "hours": "24/7",
+   "note": "Free and confidential crisis support.",
+   "url": "https://www.lifeline.org.au/"
+  },
+  {
+   "country": "au",
+   "name": "Beyond Blue",
+   "phone": "1300 22 4636",
+   "text": "Webchat at beyondblue.org.au",
+   "hours": "24/7",
+   "note": "Free counselling. Local call costs may apply.",
+   "url": "https://www.beyondblue.org.au/get-support/talk-to-a-counsellor"
+  },
+  {
+   "country": "au",
+   "name": "Suicide Call Back Service",
+   "phone": "1300 659 467",
+   "text": "Online chat and video at suicidecallbackservice.org.au",
+   "hours": "24/7",
+   "note": "Free professional counselling.",
+   "url": "https://www.suicidecallbackservice.org.au/"
+  },
+  {
+   "country": "au",
+   "name": "Kids Helpline",
+   "phone": "1800 55 1800",
+   "text": "Webchat at kidshelpline.com.au",
+   "hours": "24/7",
+   "note": "Ages 5 to 25. Free and confidential.",
+   "url": "https://kidshelpline.com.au/"
+  },
+  {
+   "country": "au",
+   "name": "13YARN",
+   "phone": "13 92 76",
+   "text": "",
+   "hours": "24/7",
+   "note": "By and for Aboriginal and Torres Strait Islander people.",
+   "url": "https://www.13yarn.org.au/"
+  },
+  {
+   "country": "nz",
+   "name": "1737, Need to Talk?",
+   "phone": "1737",
+   "text": "Text 1737",
+   "hours": "24/7",
+   "note": "Free counsellors and peer support workers.",
+   "url": "https://1737.org.nz/"
+  },
+  {
+   "country": "nz",
+   "name": "Anxiety Helpline",
+   "phone": "0800 269 4389",
+   "text": "",
+   "hours": "24/7",
+   "note": "0800 ANXIETY. For anyone feeling stressed or anxious, and their whānau and friends.",
+   "url": "https://anxiety.org.nz/helpline"
+  },
+  {
+   "country": "nz",
+   "name": "Youthline",
+   "phone": "0800 376 633",
+   "text": "Free text 234",
+   "hours": "24/7",
+   "note": "Ages 12 to 24, and anyone supporting a young person.",
+   "url": "https://youthline.co.nz/get-help/helpline/"
+  },
+  {
+   "country": "nz",
+   "name": "Suicide Crisis Helpline",
+   "phone": "0508 828 865",
+   "text": "",
+   "hours": "7am to midnight daily, not overnight",
+   "note": "0508 TAUTOKO, run by Lifeline Aotearoa. Overnight, call or text 1737.",
+   "url": "https://www.lifeline.org.nz/"
+  },
+  {
+   "country": "in",
+   "name": "Tele-MANAS",
+   "phone": "14416 or 1-800-891-4416",
+   "text": "",
+   "hours": "24/7",
+   "note": "Free, from the Ministry of Health, in many languages. Counsellors can refer you to a professional.",
+   "url": "https://telemanas.mohfw.gov.in/"
+  },
+  {
+   "country": "in",
+   "name": "Vandrevala Foundation",
+   "phone": "+91 9999 666 555",
+   "text": "WhatsApp +91 9999 666 555",
+   "hours": "24/7",
+   "note": "Free counselling for anyone in distress.",
+   "url": "https://vandrevalafoundation.com/free"
+  },
+  {
+   "country": "in",
+   "name": "iCALL (TISS)",
+   "phone": "9152987821",
+   "text": "Email icall@tiss.ac.in",
+   "hours": "Mon to Sat, 8am to 9pm",
+   "note": "Free counselling by trained professionals. Not 24/7.",
+   "url": "https://icallhelpline.org/"
+  },
+  {
+   "country": "my",
+   "name": "Befrienders Kuala Lumpur",
+   "phone": "+603-7627 2929",
+   "text": "",
+   "hours": "24/7",
+   "note": "Free and confidential, for anyone in distress or thinking about suicide.",
+   "url": "https://befrienders.org.my/"
+  },
+  {
+   "country": "my",
+   "name": "Talian HEAL",
+   "phone": "15555",
+   "text": "",
+   "hours": "8am to midnight daily",
+   "note": "Ministry of Health counsellors. Call charges may depend on your telco.",
+   "url": "https://befrienders.org.my/get-help/i-need-help-right-now/"
+  },
+  {
+   "country": "my",
+   "name": "Talian Kasih",
+   "phone": "15999",
+   "text": "WhatsApp 019-261 5999",
+   "hours": "24/7",
+   "note": "Government helpline for counselling and protection, including abuse.",
+   "url": "https://www.malaysia.gov.my/en/topics/talian-kasih-15999"
+  },
+  {
+   "country": "sg",
+   "name": "Samaritans of Singapore (SOS)",
+   "phone": "1767",
+   "text": "CareText on WhatsApp: 9151 1767",
+   "hours": "24/7",
+   "note": "For anyone in crisis or thinking about suicide.",
+   "url": "https://www.sos.org.sg/"
+  },
+  {
+   "country": "sg",
+   "name": "national mindline 1771",
+   "phone": "1771",
+   "text": "WhatsApp +65 6669 1771, or webchat at mindline.sg",
+   "hours": "24/7",
+   "note": "From the Ministry of Health. Can also help you find the right care.",
+   "url": "https://www.mindline.sg/"
+  },
+  {
+   "country": "ph",
+   "name": "NCMH Crisis Hotline",
+   "phone": "1553 or 0917-899-8727",
+   "text": "",
+   "hours": "24/7",
+   "note": "National Center for Mental Health. Smart/TNT: 0919-057-1553. Globe/TM: the 0917 number.",
+   "url": "https://ncmh.gov.ph/"
+  },
+  {
+   "country": "ph",
+   "name": "In Touch Crisis Line",
+   "phone": "+63 2 8893 7603 or +63 917 800 1123",
+   "text": "",
+   "hours": "24/7",
+   "note": "Free and anonymous emotional support.",
+   "url": "https://in-touch.org/"
+  }
+ ],
+ "find": {
+  "us": [
+   {
+    "text": "Start with a **primary care provider**. They can screen you and refer you, and your insurer may list in-network therapists.",
+    "url": "https://www.nimh.nih.gov/health/find-help",
+    "link": "NIMH: Find help"
+   },
+   {
+    "text": "Search **FindTreatment.gov** for free, low-cost or sliding-scale care near you. Call ahead to confirm details. For phone referrals: SAMHSA's National Helpline, 1-800-662-4357, free and 24/7.",
+    "url": "https://findtreatment.gov/",
+    "link": "FindTreatment.gov"
+   },
+   {
+    "text": "Working or studying? An **Employee Assistance Program** (ask HR) or your **student health center** usually offers free, confidential counselling.",
+    "url": "https://www.nimh.nih.gov/health/find-help",
+    "link": "NIMH: EAPs and school resources"
+   },
+   {
+    "text": "Uninsured or underinsured? **Open Path Collective** therapists charge $40 to $70 a session after a one-time $65 membership, for households earning under $100,000.",
+    "url": "https://openpathcollective.org/pricing-and-eligibility-for-affordable-therapy/",
+    "link": "Open Path Collective"
+   }
+  ],
+  "ca": [
+   {
+    "text": "Use the **Government of Canada** mental health page to find free programs in your province or territory.",
+    "url": "https://www.canada.ca/en/public-health/services/mental-health-services/mental-health-get-help.html",
+    "link": "Canada.ca: Get help"
+   },
+   {
+    "text": "**BounceBack** is a free CMHA program for anxiety, stress and worry, with phone coaching and videos. In many provinces you can refer yourself.",
+    "url": "https://cmha.ca/bounce-back/adults-and-youth/",
+    "link": "CMHA BounceBack"
+   },
+   {
+    "text": "In Ontario, **Ontario Structured Psychotherapy** offers free CBT for adults with anxiety, including panic attacks. No diagnosis needed.",
+    "url": "https://www.camh.ca/en/patients-and-families/programs-and-services/ontario-structured-psychotherapy-osp-program",
+    "link": "CAMH: OSP"
+   },
+   {
+    "text": "Check your workplace or school **extended health benefits**, which often cover some psychology sessions. **Open Path Collective** offers CA$50 to $90 sessions if you lack coverage.",
+    "url": "https://openpathcollective.org/pricing-and-eligibility-for-affordable-therapy/",
+    "link": "Open Path Collective"
+   }
+  ],
+  "uk": [
+   {
+    "text": "In England, **refer yourself to NHS Talking Therapies**. No GP referral or diagnosis needed, and it treats panic attacks. Age 18+ (16+ in some areas).",
+    "url": "https://www.nhs.uk/nhs-services/mental-health-services/find-nhs-talking-therapies-for-anxiety-and-depression/",
+    "link": "Find NHS Talking Therapies"
+   },
+   {
+    "text": "In Scotland, call **Living Life** (NHS 24) on 0800 328 9655, weekdays 1pm to 9pm, for free CBT-based support. Age 16+.",
+    "url": "https://www.nhshighland.scot.nhs.uk/signposts/mental-health-and-wellbeing/living-life/",
+    "link": "Living Life"
+   },
+   {
+    "text": "In Wales, sign up for **SilverCloud**, free online CBT with no referral and no waiting list. Age 16+.",
+    "url": "https://bcuhb.nhs.wales/health-advice/silvercloud-free-online-mental-health-therapy/",
+    "link": "SilverCloud Wales"
+   },
+   {
+    "text": "Anywhere in the UK, including Northern Ireland, a **GP** can assess you and refer you. Your employer, university or a local charity may also offer free talking therapy.",
+    "url": "https://www.nidirect.gov.uk/articles/mental-health-services",
+    "link": "nidirect: mental health services"
+   }
+  ],
+  "ie": [
+   {
+    "text": "See your **GP**. They can refer you to free HSE **Counselling in Primary Care** (if you have a medical card) or **SilverCloud** online CBT.",
+    "url": "https://www2.hse.ie/mental-health/services-support/talk-therapy/get/",
+    "link": "HSE: get talk therapy"
+   },
+   {
+    "text": "**Turn2Me** offers 6 free online counselling sessions to Irish residents aged 18+.",
+    "url": "https://turn2me.ie/",
+    "link": "Turn2Me"
+   },
+   {
+    "text": "Aged 12 to 25? **Jigsaw** offers free support, including text chats with a therapist.",
+    "url": "https://jigsaw.ie/",
+    "link": "Jigsaw"
+   },
+   {
+    "text": "Low-cost options like **MyMind** charge on a sliding scale, often €30 to €70 a session. Choose someone registered with a professional body such as PSI or IACP.",
+    "url": "https://www2.hse.ie/mental-health/services-support/talk-therapy/private-therapy/",
+    "link": "HSE: low-cost therapy"
+   }
+  ],
+  "au": [
+   {
+    "text": "Call **Medicare Mental Health** on 1800 595 212 (a free call, no referral needed; weekdays 8:30am to 5pm). They link you to local services, which can be free or paid, so ask about cost. It isn't a crisis line.",
+    "url": "https://www.medicarementalhealth.gov.au/",
+    "link": "Medicare Mental Health"
+   },
+   {
+    "text": "Try **Medicare Mental Health Check In**: free programs of about 6 weeks, such as 'Managing worries' and 'Facing your fears'. Age 16+, no referral needed.",
+    "url": "https://www.medicarementalhealthcheckin.gov.au/",
+    "link": "Check In"
+   },
+   {
+    "text": "For subsidised therapy, ask your **regular GP** for a Mental Health Treatment Plan and a written referral (the plan alone doesn't count as a referral). Medicare then covers part of up to 10 individual sessions a year. Ask about the gap fee before booking.",
+    "url": "https://www.healthdirect.gov.au/healthcare-and-services/mental-health/mental-health-treatment-plan",
+    "link": "healthdirect: treatment plans"
+   },
+   {
+    "text": "Aged 12 to 25? **headspace** services are free or low cost.",
+    "url": "https://headspace.org.au/",
+    "link": "headspace"
+   }
+  ],
+  "nz": [
+   {
+    "text": "Call or text **1737** any time. It's free, and they can help you work out next steps.",
+    "url": "https://1737.org.nz/",
+    "link": "1737"
+   },
+   {
+    "text": "Health NZ's **wellbeing support services** help with anxiety and stress for free. No referral needed.",
+    "url": "https://www.healthnz.govt.nz/health-topics/mental-health/where-to-get-help/wellbeing-support",
+    "link": "Health NZ: wellbeing support"
+   },
+   {
+    "text": "**Anxiety NZ** takes self-referrals for therapy and support groups, online anywhere in NZ. Some services are free; check fees first.",
+    "url": "https://anxiety.org.nz/referrals",
+    "link": "Anxiety NZ"
+   },
+   {
+    "text": "While you wait, try **Just a Thought**: free online courses, including 'Overcoming Panic'.",
+    "url": "https://www.justathought.co.nz/",
+    "link": "Just a Thought"
+   }
+  ],
+  "in": [
+   {
+    "text": "Call **Tele-MANAS** on 14416. It's free and 24/7, and a counsellor can refer you to a mental health professional, sometimes by video.",
+    "url": "https://telemanas.mohfw.gov.in/",
+    "link": "Tele-MANAS"
+   },
+   {
+    "text": "**Government hospitals** and community health centres offer outpatient mental health care under the District Mental Health Programme.",
+    "url": "https://dghs.mohfw.gov.in/national-mental-health-programme.php",
+    "link": "National Mental Health Programme"
+   },
+   {
+    "text": "**iCALL** (TISS) gives free counselling by trained professionals: 9152987821, Monday to Saturday, 8am to 9pm, or by email.",
+    "url": "https://icallhelpline.org/",
+    "link": "iCALL"
+   },
+   {
+    "text": "The **Vandrevala Foundation** offers free counselling by phone and WhatsApp, and free group therapy sessions.",
+    "url": "https://vandrevalafoundation.com/free",
+    "link": "Vandrevala Foundation"
+   }
+  ],
+  "my": [
+   {
+    "text": "Start at a government **klinik kesihatan**. Family medicine specialists there can assess you, treat you and refer you if needed.",
+    "url": "https://berita.rtm.gov.my/?p=716219",
+    "link": "RTM: KKM primary mental health care"
+   },
+   {
+    "text": "**MENTARI** community mental health centres accept online applications without a referral letter.",
+    "url": "https://mentari.moh.gov.my/services/",
+    "link": "MENTARI (MOH)"
+   },
+   {
+    "text": "Government **hospital psychiatry clinics** treat stress, anxiety and depression. Ask your klinik kesihatan or GP about a referral.",
+    "url": "https://hkl.moh.gov.my/en/about-us/department/medical-i/medical-directorate/psychiatry",
+    "link": "Hospital Kuala Lumpur Psychiatry"
+   },
+   {
+    "text": "The **Malaysian Mental Health Association** offers lower-cost therapy: RM50 a session with a trainee, RM180 to RM210 with a registered professional.",
+    "url": "https://www.mmha.org.my/find-help",
+    "link": "MMHA"
+   }
+  ],
+  "sg": [
+   {
+    "text": "Contact **national mindline 1771** by phone, WhatsApp or webchat, any time. Counsellors can refer you, and the site's 'service wayfinding' tool helps you find care.",
+    "url": "https://www.mindline.sg/",
+    "link": "mindline.sg"
+   },
+   {
+    "text": "See a GP in the **Mental Health GP Partnership**. CHAS subsidies cover anxiety disorders, and you can use MediSave for the rest.",
+    "url": "https://www.moh.gov.sg/seeking-healthcare/find-a-facility-or-service/mental-health-services/for-the-public/",
+    "link": "MOH: mental health services"
+   },
+   {
+    "text": "**Polyclinics** with mental health services have psychologists who assess and treat mild to moderate conditions.",
+    "url": "https://www.moh.gov.sg/seeking-healthcare/find-a-facility-or-service/mental-health-services/for-the-public/",
+    "link": "MOH: polyclinics"
+   },
+   {
+    "text": "Aged 16 to 30? IMH's **CHAT** offers confidential assessment and support. Community teams also help: YIT for ages 12 to 25, COMIT for 18 and over.",
+    "url": "https://www.moh.gov.sg/seeking-healthcare/find-a-facility-or-service/mental-health-services/for-the-public/",
+    "link": "MOH: community teams"
+   }
+  ],
+  "ph": [
+   {
+    "text": "Use **PhilHealth's Outpatient Mental Health Package**: members and dependents aged 10+ get up to ₱9,000 a year for mental health care at accredited facilities.",
+    "url": "https://www.philhealth.gov.ph/news/up/article/2025/news_67ce834b70a58.php",
+    "link": "PhilHealth"
+   },
+   {
+    "text": "The **National Center for Mental Health** in Mandaluyong offers outpatient consultations by appointment, plus online consultations for adults.",
+    "url": "https://ncmh.gov.ph/",
+    "link": "NCMH"
+   },
+   {
+    "text": "**In Touch** runs subsidised counselling for people who can't afford it. Call 02 8893 1893 and press 1.",
+    "url": "https://in-touch.org/counseling-2/",
+    "link": "In Touch"
+   },
+   {
+    "text": "Students: your **school's counselling office** is often free.",
+    "url": "",
+    "link": ""
+   }
+  ],
+  "all": [
+   {
+    "text": "Start with a **GP or primary-care doctor**. They can rule out physical causes and refer you to free or subsidised therapy.",
+    "url": "",
+    "link": ""
+   },
+   {
+    "text": "Ask any therapist about a **sliding scale**. University training clinics and **group CBT** often cost less.",
+    "url": "",
+    "link": ""
+   },
+   {
+    "text": "While you wait, try a free CBT workbook for panic, such as the Centre for Clinical Interventions' **Panic** modules.",
+    "url": "https://www.cci.health.wa.gov.au/Resources/Looking-After-Yourself/Panic",
+    "link": "CCI: Panic"
+   }
+  ]
+ },
+ "learn": [
+  {
+   "id": "what-is-panic",
+   "title": "What a panic attack is (and why it isn't dangerous)",
+   "body_markdown": "### A false alarm, not a danger signal\nA panic attack is a sudden wave of intense fear that builds fast and peaks within minutes. Your body reacts as if you're in danger, even when you're not.\n\nCommon feelings include:\n- a pounding or racing heart\n- shortness of breath, or feeling you can't get enough air\n- chest tightness, shaking, sweating, chills or hot flushes\n- dizziness, tingling or numbness\n- feeling unreal or detached from yourself\n- fear that you're dying, losing control or \"going crazy\"\n\n### How long it lasts\nSymptoms usually peak within about 10 minutes. Most attacks last 5 to 20 minutes, and a few last up to an hour. You may feel shaky or worn out for a while afterwards as the adrenaline settles. That's normal.\n\n### Why it isn't dangerous\nThe NHS puts it simply: panic attacks are frightening, but they're not dangerous. They don't cause physical harm. The scary sensations come from adrenaline (your body's alarm hormone) and from breathing faster than your body needs.\n\nFainting during panic is uncommon, because panic tends to raise blood pressure rather than drop it. (People with a strong blood or needle phobia are an exception and can sometimes faint.)\n\n### You're not alone\nAbout 13 in every 100 people have at least one panic attack in their lifetime, and most never develop an ongoing problem. When attacks keep coming out of the blue, and you start dreading the next one or avoiding places, that pattern is called panic disorder. It's common, and it's very treatable.\n\n### One important check\nIf you haven't seen a doctor about these symptoms, it's worth going once. A few physical conditions, such as thyroid or heart-rhythm problems, can feel similar. Ruling them out helps you trust that what you're feeling is panic. See \"When to see a doctor\" for urgent warning signs.",
+   "sources": [
+    {
+     "title": "NHS: Panic disorder",
+     "url": "https://www.nhs.uk/mental-health/conditions/panic-disorder/"
+    },
+    {
+     "title": "Cleveland Clinic: Panic attacks and panic disorder",
+     "url": "https://my.clevelandclinic.org/health/diseases/4451-panic-attack-panic-disorder"
+    },
+    {
+     "title": "de Jonge et al. (2016): Cross-national epidemiology of panic attacks and panic disorder",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/27775828/"
+    },
+    {
+     "title": "HeretoHelp / Anxiety Canada: Floating with panic",
+     "url": "https://www.heretohelp.bc.ca/factsheet/fact-finder-floating-with-panic"
+    },
+    {
+     "title": "Mayo Clinic: Panic attacks and panic disorder",
+     "url": "https://www.mayoclinic.org/diseases-conditions/panic-attacks/symptoms-causes/syc-20376021"
+    }
+   ]
+  },
+  {
+   "id": "panic-cycle",
+   "title": "The panic cycle: why it keeps coming back",
+   "body_markdown": "### How a spark becomes a fire\nPanic usually follows a loop:\n1. **A trigger.** Sometimes a stressful situation, sometimes just a body sensation, like a skipped heartbeat or feeling light-headed.\n2. **A scary thought.** \"Something's wrong. Is this a heart attack?\"\n3. **The alarm goes off.** Your brain releases adrenaline. Your heart speeds up, your breathing quickens and your muscles tense.\n4. **More sensations.** These new feelings seem to \"prove\" the scary thought, so the fear rises again.\n\nRound and round it goes, until the alarm runs out of fuel. It always does.\n\n### The breathing piece\nWhen you're scared, you tend to breathe fast and shallow. That blows off too much carbon dioxide (CO2), which can cause light-headedness, tingling in your hands or around your mouth, a racing heart and a feeling of not getting enough air. Your oxygen level is usually normal. The \"can't breathe\" feeling comes from the CO2 change, not from a lack of oxygen.\n\n### Fear of fear\nAfter a few attacks, many people start scanning their body for warning signs and dreading the next one. This \"fear of fear\" can set off attacks on its own.\n\n### Safety behaviours: the hidden trap\nSafety behaviours are things we do \"just in case\": always sitting near the exit, carrying water, avoiding exercise, leaving the moment you feel odd, or asking someone again and again whether you're okay.\n\nThey make sense, and they bring quick relief. But they teach your brain the wrong lesson: \"I only got through it because I escaped.\" So the fear stays. In one experiment, people with panic disorder who dropped their safety behaviours during practice lost more of their catastrophic beliefs than people who kept them.\n\nReassurance-seeking works the same way. Googling symptoms or asking \"Are you sure I'm fine?\" calms you for a moment, then the doubt comes back, often stronger.\n\n### The good news\nBecause panic is a learned loop, it can be unlearned. Treatment helps you notice the sensations, see them as harmless and stop running from them. Over time, the alarm gets quieter.",
+   "sources": [
+    {
+     "title": "Cleveland Clinic: Hyperventilation syndrome",
+     "url": "https://my.clevelandclinic.org/health/diseases/24860-hyperventilation-syndrome"
+    },
+    {
+     "title": "Merck Manual Professional: Hyperventilation syndrome",
+     "url": "https://www.merckmanuals.com/professional/pulmonary-disorders/symptoms-of-pulmonary-disorders/hyperventilation-syndrome"
+    },
+    {
+     "title": "NIMH: Panic Disorder: When Fear Overwhelms",
+     "url": "https://www.nimh.nih.gov/health/publications/panic-disorder-when-fear-overwhelms"
+    },
+    {
+     "title": "Salkovskis et al. (1999): Safety-seeking behaviours in panic disorder",
+     "url": "https://www.psy.ox.ac.uk/publications/428540"
+    },
+    {
+     "title": "Cougle et al. (2012): Excessive reassurance seeking and anxiety",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/22019424/"
+    }
+   ]
+  },
+  {
+   "id": "in-the-moment",
+   "title": "What helps in the moment",
+   "body_markdown": "### First, name it\nSay to yourself: \"This is panic. It's adrenaline. It's uncomfortable, but it isn't dangerous, and it will pass.\" Naming what's happening can take some of the edge off.\n\n### Slow your breathing, gently\n- Breathe in softly through your nose for about 4 seconds.\n- Breathe out slowly through your mouth for a little longer, about 6 seconds.\n- Keep going for a few minutes.\n\nThat works out to around 6 breaths a minute, a pace that helps your heart and breathing settle together. Don't gulp big breaths. If focusing on your breathing makes you feel worse, switch to another tool. Skip paper-bag breathing: it's no longer recommended and can be risky.\n\n### Try a physiological sigh\nBreathe in through your nose, then take a second short sip of air on top. Let it all out slowly through your mouth. Repeat a few times. Early research in healthy adults is promising.\n\n### Come back to your senses\nFind 5 things you can see, 4 you can feel, 3 you can hear, 2 you can smell and 1 you can taste. Or press your feet into the floor and notice the pressure. This pulls your attention out of scary thoughts and into the present.\n\n### Ride the wave instead of fighting it\nFighting panic tends to feed it. Instead, try the AWARE steps:\n- **Acknowledge:** \"I'm afraid, but I'm not in danger.\"\n- **Wait and watch:** stay where you are if you can, and let the wave peak and pass.\n- **Actions:** small helpful things, like slow breathing or loosening your shoulders.\n- **Repeat** if another wave comes.\n- **End:** remind yourself it always ends.\n\nIn one study, people with panic disorder who practised *accepting* their sensations felt less anxious than people who tried to push them away.\n\n### Tools, not shields\nThink of these as ways to ride the wave, not as the only thing standing between you and disaster. You're safe even if you don't do them perfectly. Over time, the goal is to learn that panic passes on its own.\n\n### Get help right away if...\nYou have chest pain that spreads to your arm, jaw, neck or back, you faint, or the symptoms feel different from your usual attacks. Call your local emergency number.",
+   "sources": [
+    {
+     "title": "NHS: Breathing exercises for stress",
+     "url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/"
+    },
+    {
+     "title": "Rethink Mental Illness: How do I manage a panic attack?",
+     "url": "https://rethink.org/advice-and-information/get-help-now/self-help-guides-for-urgent-help/how-do-i-manage-a-panic-attack/"
+    },
+    {
+     "title": "Steffen et al. (2017): Resonance frequency breathing, HRV, blood pressure and mood",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5575449/"
+    },
+    {
+     "title": "Stanford Medicine (2023): Cyclic sighing can help breathe away anxiety",
+     "url": "https://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html"
+    },
+    {
+     "title": "Cleveland Clinic: 5-4-3-2-1 grounding technique",
+     "url": "https://health.clevelandclinic.org/54321-grounding-technique"
+    },
+    {
+     "title": "AnxietyCoach (D. Carbonell): AWARE steps",
+     "url": "https://www.anxietycoach.com/overcoming-panic-attacks.html"
+    },
+    {
+     "title": "Levitt et al. (2004): Acceptance versus suppression in panic disorder",
+     "url": "https://contextualscience.org/publications/levitt_brown_orsillo_barlow_2004"
+    }
+   ]
+  },
+  {
+   "id": "when-the-trigger-is-love",
+   "title": "When the trigger is love",
+   "body_markdown": "If your panic started after a breakup, a rejection, or a relationship slipping away, you're not being dramatic. Heartbreak is a real loss, and your brain and body treat it like one.\n\n### What's happening inside\n\n- **Rejection registers as pain.** When 40 people who'd recently been through an unwanted breakup looked at a photo of their ex, brain areas that handle the physical feeling of pain became active.\n- **Longing works a bit like craving.** In a small study of 15 people who'd been rejected but were still in love, an ex's photo lit up reward and craving areas. The urge to text or check is a brain state, not a sign you should act on it. The hopeful part: attachment-related activity was lower in people further from the breakup.\n- **You lost a source of calm.** Partners help steady each other's sense of safety. Losing that can throw body and mind off until you rebuild calm on your own and with others.\n\n### Why the panic keeps returning\n\n- **Checking keeps the wound open.** People who watched an ex's Facebook more reported more distress and longing. That's a link, not proof. Rereading old chats may work similarly: quick relief, then the anxiety returns.\n- **\"Who am I without them?\"** After a breakup, people often feel less sure of who they are, and that confusion predicts more distress.\n- **If you tend to fear being left, it can hit harder.** People higher in attachment anxiety feel more preoccupied and distressed after breakups. That's a pattern, not a flaw, and therapy helps.\n\n### What helps\n\n- **Calm your body first.** Breathe slowly, feet on the floor. Panic attacks are frightening but not dangerous, and most pass within 5 to 20 minutes.\n- **Put space between you and the triggers.** Mute, archive, or wait a day before reaching out.\n- **Be gentle with yourself.** Divorcing adults who talked about the split with more self-compassion had fewer intrusive emotions months later.\n- **Write it out.** Writing about a breakup has helped in studies, and writing about anything good that came from it lifted positive feelings. Results vary, so treat it as one tool.\n- **Rebuild your sense of self.** In one study, reflecting on a breakup over several weeks helped people feel clearer about who they are, which eased distress.\n\n### When to reach for more support\n\n- Panic attacks keep coming, or you've worried about the next one for a month or more.\n- Low mood lasts for weeks, or sleep, eating, school or work are slipping.\n- You're leaning on alcohol or drugs to cope.\n- **Thoughts of suicide or self-harm:** reach a person today. The **Crisis help** button at the top shows free lines for your country. If you're in danger, call your local emergency number.\n- **Sudden chest pain, trouble breathing or fainting:** get emergency help. Rarely, intense stress affects the heart, and only a doctor can tell that apart from panic.\n\nSteady can keep you company in hard moments, but it isn't a therapist. A person who can get to know you over time is worth reaching for.",
+   "sources": [
+    {
+     "title": "Social rejection shares somatosensory representations with physical pain (Kross et al., 2011, PNAS)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/21444827/"
+    },
+    {
+     "title": "Reward, addiction, and emotion regulation systems associated with rejection in love (Fisher et al., 2010)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/20445032/"
+    },
+    {
+     "title": "Does rejection hurt? An fMRI study of social exclusion (Eisenberger et al., 2003)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/14551436/"
+    },
+    {
+     "title": "Staying connected when coming apart (Mason, Sbarra et al., 2012), summarising Sbarra & Hazan's coregulation model",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4495913"
+    },
+    {
+     "title": "Facebook surveillance of former romantic partners (Marshall, 2012)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/22946958/"
+    },
+    {
+     "title": "Who am I without you? The influence of romantic breakup on the self-concept (Slotter, Gardner & Finkel, 2010)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/20008964/"
+    },
+    {
+     "title": "Physical, emotional, and behavioral reactions to breaking up (Davis, Shaver & Vernon, 2003)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/15018675/"
+    },
+    {
+     "title": "When leaving your ex, love yourself (Sbarra, Smith & Mehl, 2012)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/22282874/"
+    },
+    {
+     "title": "Mending broken hearts: expressive writing after a relationship breakup (Lepore & Greenberg, 2002)",
+     "url": "https://profiles.foxchase.org/en/publications/mending-broken-hearts-effects-of-expressive-writing-on-mood-cogni/"
+    },
+    {
+     "title": "Promoting positive emotions following relationship dissolution through writing (Lewandowski, 2009)",
+     "url": "https://doi.org/10.1080/17439760802068480"
+    },
+    {
+     "title": "Participating in research on romantic breakups promotes emotional recovery via changes in self-concept clarity (Larson & Sbarra, 2015)",
+     "url": "https://journals.sagepub.com/doi/abs/10.1177/1948550614563085"
+    },
+    {
+     "title": "Panic disorder (NHS)",
+     "url": "https://www.nhs.uk/conditions/panic-disorder/"
+    },
+    {
+     "title": "Takotsubo cardiomyopathy (StatPearls, NCBI Bookshelf)",
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK430798/"
+    },
+    {
+     "title": "APA health advisory: generative AI chatbots and wellness apps for mental health (2025)",
+     "url": "https://www.apa.org/topics/artificial-intelligence-machine-learning/health-advisory-chatbots-wellness-apps"
+    }
+   ]
+  },
+  {
+   "id": "long-term",
+   "title": "What helps long-term",
+   "body_markdown": "### CBT: the best-studied treatment\nCognitive behavioural therapy (CBT) is the main recommended treatment for panic. You learn how your thoughts, body sensations and actions keep panic going, then practise changing them. The UK's NICE guidance suggests 7 to 14 hours of CBT in total for panic disorder, usually in weekly sessions finished within 4 months. The American Psychological Association describes typical courses of about 9 to 12 weeks.\n\n### Facing the sensations on purpose\nA key part of CBT for panic is *interoceptive exposure*. With a therapist's guidance, you bring on harmless versions of panic feelings, such as spinning in a chair to feel dizzy or jogging on the spot to raise your heart rate. Your brain learns these sensations are safe. In a large analysis of CBT trials, programmes that included this worked better and had fewer dropouts.\n\n### Dropping safety behaviours, step by step\nGradually you let go of \"just in case\" habits and return to places you've been avoiding. It feels uncomfortable at first, then gets easier.\n\n### Making peace with \"not knowing\"\nNeeding to be 100% sure you're okay keeps anxiety going. Practising sitting with uncertainty, instead of seeking reassurance, helps the fear lose its grip.\n\n### Everyday foundations\n- **Move your body.** Regular physical activity reduces anxiety. Check with a doctor first if you have a heart condition.\n- **Protect your sleep.** Losing even a few hours of sleep can raise anxiety.\n- **Go easy on caffeine.** High doses trigger panic attacks in many people with panic disorder. Cutting back is worth trying.\n- **Watch alcohol and drugs.** Alcohol can bring short relief, then make anxiety worse.\n- **Try mindfulness.** In a 2022 trial, an 8-week mindfulness course helped adults with anxiety disorders about as much as a common anti-anxiety medicine.\n\n### Free or low-cost self-help while you wait\n- **CCI \"When Panic Attacks\"** workbook (Western Australia Health): 7 downloadable modules.\n- **NHS Every Mind Matters** (UK): free tips and a personal plan.\n- **THIS WAY UP Panic** course (Australia): paid, or free with a clinician's prescription.\n\nNICE recommends self-help as a first step for mild to moderate panic disorder.\n\n### Be patient with yourself\nProgress usually takes weeks of practice, and setbacks are normal. A bad day doesn't mean you've failed or that treatment isn't working.",
+   "sources": [
+    {
+     "title": "NICE CG113: What treatments should I be offered for panic disorder?",
+     "url": "https://www.nice.org.uk/guidance/cg113/ifp/chapter/What-treatments-should-I-be-offered-for-panic-disorder"
+    },
+    {
+     "title": "APA Monitor (2025): Panic disorder treatment progress",
+     "url": "https://www.apa.org/monitor/2025/11-12/panic-disorder-treatment-progress"
+    },
+    {
+     "title": "Pompoli et al. (2018): Dismantling CBT for panic disorder",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6137372/"
+    },
+    {
+     "title": "Miller & McGuire (2023): Targeting intolerance of uncertainty, meta-analysis",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37657623/"
+    },
+    {
+     "title": "Singh et al. (2023): Physical activity for depression and anxiety, BJSM",
+     "url": "https://doi.org/10.1136/bjsports-2022-106195"
+    },
+    {
+     "title": "Palmer et al. (2024): Sleep loss and emotion meta-analysis",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38127505/"
+    },
+    {
+     "title": "Caffeine and panic disorder meta-analysis (2022)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34871964/"
+    },
+    {
+     "title": "Hoge et al. (2022): Mindfulness (MBSR) vs escitalopram, JAMA Psychiatry",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36350591/"
+    },
+    {
+     "title": "Centre for Clinical Interventions: When Panic Attacks workbook",
+     "url": "https://www.cci.health.wa.gov.au/Resources/Looking-After-Yourself/Panic"
+    },
+    {
+     "title": "NHS Every Mind Matters",
+     "url": "https://www.nhs.uk/every-mind-matters/"
+    },
+    {
+     "title": "THIS WAY UP",
+     "url": "https://thiswayup.org.au/"
+    }
+   ]
+  },
+  {
+   "id": "therapy",
+   "title": "Types of therapy and what sessions are like",
+   "body_markdown": "### The main options\n- **CBT (cognitive behavioural therapy):** the first choice for panic. Practical and skills-based, with practice between sessions.\n- **Exposure therapy:** part of CBT. You gradually face feared sensations and situations, with support.\n- **Panic-focused psychodynamic therapy:** explores the feelings and meanings behind panic. A large review found it a reasonable option too, though the evidence is less certain than for CBT.\n- **ACT (acceptance and commitment therapy):** teaches you to make room for anxious feelings while doing what matters to you. It helps anxiety in general; evidence for panic specifically is weaker.\n- **Applied relaxation:** recommended for generalised anxiety, but less helpful for panic on its own.\n- **Guided self-help:** a CBT workbook or online course with short check-ins from a practitioner. A good first step for mild to moderate panic.\n\n### How many sessions?\nOften somewhere between 5 and 15. The NHS says people usually have 5 to 15 CBT sessions, and NICE suggests 7 to 14 hours of CBT for panic. Many people notice some improvement within 6 to 8 weeks.\n\n### Your first session\nIt's mostly a conversation. The therapist asks what's been happening, how it affects your life and what you'd like to change. You don't need perfect words. \"I keep having panic attacks and I'm scared of the next one\" is enough.\n\n### Later sessions might include\n- spotting scary thoughts (\"My heart's racing, so I'm having a heart attack\") and checking them against the evidence\n- mapping how the panic cycle works for you\n- practising bringing on sensations safely\n- building an \"exposure ladder\" of avoided situations, from easiest to hardest\n- homework, such as a diary or practice tasks. This part matters a lot.\n\n### Is this therapist right for me?\nFeeling comfortable with and trusting your therapist really matters. If you've given it a fair try and things aren't improving, it's okay to say so, or to try someone else.\n\n### Online therapy\nTherapy by video can work well. Check that the therapist is licensed or registered where you live, read the privacy policy, and ask what the service does if you're in crisis.",
+   "sources": [
+    {
+     "title": "NHS: Cognitive behavioural therapy (CBT)",
+     "url": "https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/talking-therapies-and-counselling/cognitive-behavioural-therapy-cbt/"
+    },
+    {
+     "title": "NICE CG113: What treatments should I be offered for panic disorder?",
+     "url": "https://www.nice.org.uk/guidance/cg113/ifp/chapter/What-treatments-should-I-be-offered-for-panic-disorder"
+    },
+    {
+     "title": "Papola et al. (2022): Psychotherapies for panic disorder, network meta-analysis",
+     "url": "https://www.cambridge.org/core/product/28067C572FEE0D11A7F0E8EABCD182F4/core-reader"
+    },
+    {
+     "title": "Haller et al. (2021): Acceptance- and mindfulness-based interventions for anxiety disorders",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8516851"
+    },
+    {
+     "title": "NIMH: Psychotherapies",
+     "url": "https://www.nimh.nih.gov/health/topics/psychotherapies"
+    },
+    {
+     "title": "American Psychiatric Association: Treating Panic Disorder quick reference (2009)",
+     "url": "https://www.carelonbehavioralhealth.com/content/dam/digital/carelon/cbh-assets/documents/historical/apa-panic-disorders-quick-reference-guide.pdf"
+    }
+   ]
+  },
+  {
+   "id": "find-a-therapist",
+   "title": "Finding an affordable therapist, by country",
+   "body_markdown": "*For step-by-step options, pick your country on the Get help tab.*\n\n### Start here, wherever you live\nA GP or primary-care doctor can check your physical health, refer you, and often unlock free or subsidised therapy.\n\n### United States\n- **Insurance, student health or an Employee Assistance Program (EAP).** Many employers offer an EAP, which is free and confidential.\n- **Community health centers** charge on a sliding scale based on income.\n- **Open Path Collective:** a nonprofit network with sessions of about $40 to $70 for people who are uninsured or underinsured (there's a one-time membership fee).\n- **Directories:** Psychology Today and the APA Psychologist Locator let you filter by issue, cost and insurance.\n- **988** can also help connect you with local services.\n\n### UK (England)\n- **NHS Talking Therapies:** NHS-funded, and you can refer yourself without seeing a GP if you're 18 or over (16 in some areas). CBT is offered in person, by phone, by video or online. Waits vary by area.\n\n### Australia\n- **Better Access:** with a Mental Health Treatment Plan from your GP, you can get Medicare rebates for up to 10 individual and 10 group sessions per calendar year. Since 1 November 2025, the plan must come from your MyMedicare-registered practice or your usual GP.\n- **Medicare Mental Health:** 1800 595 212 (weekdays, 8:30am to 5pm) for free advice and referrals. It is not a crisis line.\n- **headspace** (ages 12 to 25): free or low-cost support.\n\n### Canada\n- Support depends on your province. For example, **Ontario Structured Psychotherapy** offers free CBT for adults with anxiety, and most areas accept self-referral.\n- **Open Path** also works in Canada (about CA$50 to $90 per session).\n\n### India\n- **Tele-MANAS:** call 14416 or 1800-89-14416. Free, 24/7, in many languages, and it can link you to ongoing care.\n- **iCall (TISS):** free counselling by phone on 9152987821, Monday to Saturday. Check current hours on its website.\n\n### Singapore and Malaysia\n- **Singapore:** you can walk into a polyclinic for an assessment and a referral to subsidised care.\n- **Malaysia:** government klinik kesihatan (public health clinics) can refer you to hospital psychiatry or psychology services.\n\n### Ways to save money\n- Ask every therapist whether they offer a sliding scale.\n- University training clinics often offer low-cost sessions with supervised trainees.\n- Group CBT is usually cheaper and can work well.",
+   "sources": [
+    {
+     "title": "NIMH: Help for mental illnesses",
+     "url": "https://www.nimh.nih.gov/health/find-help"
+    },
+    {
+     "title": "HRSA: What is a health center?",
+     "url": "https://bphc.hrsa.gov/about/what-is-a-health-center"
+    },
+    {
+     "title": "Open Path Collective: FAQ",
+     "url": "https://openpathcollective.org/faq/"
+    },
+    {
+     "title": "APA Psychologist Locator",
+     "url": "https://locator.apa.org/"
+    },
+    {
+     "title": "NHS: NHS Talking Therapies",
+     "url": "https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/talking-therapies-and-counselling/nhs-talking-therapies/"
+    },
+    {
+     "title": "Australian Department of Health: Better Access FAQ",
+     "url": "https://www.health.gov.au/sites/default/files/2026-05/frequently-asked-questions-better-access-to-psychiatrists-psychologists-and-general-practitioners-through-the-mbs-initiative.pdf"
+    },
+    {
+     "title": "Medicare Mental Health: Phone service",
+     "url": "https://www.medicarementalhealth.gov.au/phone"
+    },
+    {
+     "title": "headspace: How headspace can help",
+     "url": "https://headspace.org.au/young-people/how-headspace-can-help/"
+    },
+    {
+     "title": "Ontario Health: Ontario Structured Psychotherapy",
+     "url": "https://www.ontariohealth.ca/getting-health-care/mental-health-addictions/depression-anxiety-ontario-structured-psychotherapy"
+    },
+    {
+     "title": "DGHS India: National Mental Health Programme / Tele-MANAS",
+     "url": "https://dghs.mohfw.gov.in/national-mental-health-programme.php"
+    },
+    {
+     "title": "iCall (TISS)",
+     "url": "https://icallhelpline.org/"
+    },
+    {
+     "title": "MOH Singapore: Primary mental healthcare services",
+     "url": "https://moh.gov.sg/seeking-healthcare/find-a-medical-facility/mental-health-services/primary-mental-healthcare-services"
+    }
+   ]
+  },
+  {
+   "id": "see-a-doctor",
+   "title": "When to see a doctor",
+   "body_markdown": "### See a doctor once, to rule things out\nIf you haven't already, book a GP or primary-care appointment. Several conditions can feel like panic, including:\n- heart-rhythm problems\n- an overactive thyroid\n- asthma\n- low blood sugar\n- effects of caffeine, nicotine, alcohol, medicines or recreational drugs\n\nUsually only simple checks are needed. Once physical causes are ruled out, you can treat panic as panic, and that clarity helps on its own.\n\n### Call emergency services right away if you have\n- chest pain or pressure that doesn't go away\n- pain spreading to your arm, neck, jaw or back\n- chest pain with sweating, nausea, light-headedness or breathlessness\n- severe trouble breathing, or you faint\n- sudden weakness or numbness on one side, a drooping face or slurred speech\n\nPanic can feel like a heart attack. **If you're not sure, get checked.** You're not wasting anyone's time.\n\nEmergency numbers: 911 (US, Canada, Philippines), 999 (UK, Malaysia), 112 or 999 (Ireland), 000 (Australia), 111 (New Zealand), 112 (India), 995 (Singapore). Elsewhere, use your local emergency number.\n\n### Get checked soon if\n- symptoms come on with exertion and ease when you rest\n- symptoms build slowly or last for hours\n- an attack lasts much longer than usual, even with slow breathing\n- your heartbeat stays very fast or irregular after the panic settles\n- you still feel unwell once your breathing has calmed\n- symptoms are clearly different from your usual attacks\n\n### Also talk to a doctor if\n- panic is getting in the way of school, work or seeing people\n- you're avoiding more and more places\n- you're using alcohol or drugs to cope\n- you feel low or hopeless most days\n\n### If you're thinking about suicide or self-harm\nPlease reach out now. You don't have to be in immediate danger to call. The **Crisis help** button at the top of every screen lists free, confidential lines for your country. In danger right now? Call your local emergency number. Anywhere else, findahelpline.com lists free services by country.",
+   "sources": [
+    {
+     "title": "NHS: Chest pain",
+     "url": "https://www.nhs.uk/symptoms/chest-pain/"
+    },
+    {
+     "title": "NHS: Stroke symptoms",
+     "url": "https://www.nhs.uk/conditions/stroke/symptoms/"
+    },
+    {
+     "title": "Tunnell et al. (2024): Distinguishing panic symptoms from medical illness",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11109415/"
+    },
+    {
+     "title": "Mayo Clinic: Panic attacks and panic disorder",
+     "url": "https://www.mayoclinic.org/diseases-conditions/panic-attacks/symptoms-causes/syc-20376021"
+    },
+    {
+     "title": "NHS: Overactive thyroid symptoms",
+     "url": "https://www.nhs.uk/conditions/overactive-thyroid-hyperthyroidism/symptoms/"
+    },
+    {
+     "title": "Rethink Mental Illness: How do I manage a panic attack?",
+     "url": "https://rethink.org/advice-and-information/get-help-now/self-help-guides-for-urgent-help/how-do-i-manage-a-panic-attack/"
+    },
+    {
+     "title": "NHS: Help for suicidal thoughts",
+     "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/help-for-suicidal-thoughts/"
+    }
+   ]
+  },
+  {
+   "id": "medication",
+   "title": "Medication: an overview to discuss with a doctor",
+   "body_markdown": "*This is general information to help you talk with a doctor. It's not advice to start, stop or change any medicine.*\n\n### Therapy, medicine or both?\nBoth CBT and medication can help panic disorder. Some people use one, some use both. It's a personal decision to make with a doctor, based on your symptoms, history and preferences.\n\n### SSRIs\nSSRIs are a type of antidepressant and the usual first-choice medicine for panic disorder. Examples include sertraline, escitalopram, citalopram and paroxetine. Good to know:\n- They usually take 1 to 2 weeks to start working and up to 8 weeks to work fully.\n- Anxiety can feel a little worse in the first weeks.\n- People usually keep taking them for at least 6 months after they feel better.\n- Don't stop suddenly. A doctor can help you lower the dose slowly.\n- **If you're 24 or under**, you may be more at risk of suicidal thoughts when starting. If that happens, tell a doctor straight away.\n\n### Other options a doctor might mention\n- **Venlafaxine**, a related antidepressant (an SNRI), is also used for panic disorder.\n- **Older antidepressants**, such as imipramine or clomipramine, are sometimes considered if SSRIs don't suit you.\n- **Beta-blockers** are sometimes used for physical symptoms like a racing heart.\n\n### Benzodiazepines\nMedicines like alprazolam and lorazepam work fast, but they carry risks of dependence and withdrawal. The UK's NICE guidance says they shouldn't be prescribed for panic disorder, because they're linked to worse long-term outcomes. The US FDA requires a boxed warning about misuse, addiction, dependence and withdrawal. If you already take one, don't stop suddenly; talk to your prescriber.\n\n### Questions to ask your doctor\n- What are my options, including therapy?\n- What side effects should I watch for?\n- How long until I might notice a difference?\n- How will we know if it's working?\n- What's the plan if I want to stop?\n\nGuidance differs between countries, so your doctor may suggest something different. That's okay. Ask questions until you feel clear.",
+   "sources": [
+    {
+     "title": "NICE CG113: Generalised anxiety disorder and panic disorder in adults",
+     "url": "https://www.nice.org.uk/guidance/cg113"
+    },
+    {
+     "title": "NHS: SSRI antidepressants",
+     "url": "https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/medicines-and-psychiatry/ssri-antidepressants/overview/"
+    },
+    {
+     "title": "FDA (2020): Boxed warning updated for benzodiazepines",
+     "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-requiring-boxed-warning-updated-improve-safe-use-benzodiazepine-drug-class"
+    },
+    {
+     "title": "NIMH: Panic Disorder: When Fear Overwhelms",
+     "url": "https://www.nimh.nih.gov/health/publications/panic-disorder-when-fear-overwhelms"
+    },
+    {
+     "title": "American Psychiatric Association: Treating Panic Disorder quick reference (2009)",
+     "url": "https://www.carelonbehavioralhealth.com/content/dam/digital/carelon/cbh-assets/documents/historical/apa-panic-disorders-quick-reference-guide.pdf"
+    }
+   ]
+  }
+ ],
+ "takeaways": [
+  "Panic attacks are frightening but not dangerous. They usually peak within about 10 minutes, and most pass within 5 to 20 minutes.",
+  "The scary sensations come from adrenaline and over-breathing. The 'can't breathe' feeling is usually a carbon dioxide shift, not a lack of oxygen.",
+  "Panic grows through a loop of body sensations, scary thoughts and safety behaviours. Escaping, avoiding and seeking reassurance keep the loop going.",
+  "In the moment: name it, slow your out-breath, ground yourself in your senses, and ride the wave instead of fighting it.",
+  "If your panic is tied to heartbreak, that's real grief. Urges to text or check them rise and fall like waves; delaying instead of acting is a skill you can practise.",
+  "CBT with exposure is the best-supported treatment. It usually takes about 5 to 15 sessions, and many people notice improvement within 6 to 8 weeks.",
+  "See a doctor once to rule out physical causes. Call emergency services for chest pain spreading to your arm, jaw or back, for fainting, or for symptoms that feel different from your usual panic.",
+  "Affordable help exists: NHS Talking Therapies self-referral (England), Better Access (Australia), Tele-MANAS (India), and sliding-scale or community clinics (US).",
+  "Medication decisions belong with a doctor. SSRIs are the usual first choice; benzodiazepines are generally not recommended for panic disorder.",
+  "If you ever think about suicide or self-harm, reach a person right away. The Crisis help button at the top lists free lines for your country, or call your local emergency number.",
+  "This app can support you between steps, but it doesn't replace real people or professional care."
+ ],
+ "sos": [
+  {
+   "name": "Ride the wave (AWARE)",
+   "when": "When you feel the urge to escape, fight the feelings or keep checking your body.",
+   "steps": [
+    "Acknowledge: I'm afraid, but I'm not in danger.",
+    "Stay where you are if you can.",
+    "Rate your fear from 0 to 10.",
+    "Watch the feelings rise, peak and fall.",
+    "Don't fight them. Let them be there.",
+    "If another wave comes, start again.",
+    "Remember: it always ends."
+   ],
+   "why_it_works": "Fighting or fleeing panic teaches your brain the sensations are dangerous. Letting the wave pass shows you they are survivable, which weakens the panic cycle over time.",
+   "evidence": "Moderate (indirect): AWARE has not been tested as a package. But in a study of people with panic disorder, accepting sensations reduced anxiety and avoidance compared with suppressing them, and it matches the core principle of CBT.",
+   "source_url": "https://www.anxietycoach.com/overcoming-panic-attacks.html",
+   "level": "Core CBT idea"
+  },
+  {
+   "name": "Slow breathing with a longer out-breath",
+   "when": "When your breathing is fast, or you feel light-headed or tingly.",
+   "steps": [
+    "Sit or stand with both feet flat.",
+    "Drop your shoulders. Unclench your jaw.",
+    "Breathe in softly through your nose for 4.",
+    "Breathe out slowly through your mouth for 6.",
+    "Keep breaths gentle. No big gulps.",
+    "Repeat for 2 to 5 minutes.",
+    "If this feels worse, switch to grounding."
+   ],
+   "why_it_works": "Slowing to about 6 breaths a minute counters over-breathing, lets carbon dioxide levels recover and engages the body's calming (parasympathetic) system. The longer out-breath leans on that 'brake'.",
+   "evidence": "Moderate: a 2023 meta-analysis found small-to-moderate drops in anxiety (g = -0.32). Inside CBT for panic it adds little on its own, but it is low-risk and helps some people stay in treatment.",
+   "source_url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/",
+   "level": "Moderate evidence"
+  },
+  {
+   "name": "5-4-3-2-1 grounding",
+   "when": "When scary thoughts are racing, or you feel unreal or detached.",
+   "steps": [
+    "Name 5 things you can see.",
+    "Name 4 things you can feel or touch.",
+    "Name 3 things you can hear.",
+    "Name 2 things you can smell.",
+    "Name 1 thing you can taste.",
+    "Go slowly. Say them out loud if you can."
+   ],
+   "why_it_works": "It moves your attention off alarming body sensations and 'what if' thoughts and onto neutral information from your senses, anchoring you in the present.",
+   "evidence": "Limited: widely recommended and low-risk, but no controlled trials for panic attacks.",
+   "source_url": "https://health.clevelandclinic.org/54321-grounding-technique",
+   "level": "Widely used"
+  },
+  {
+   "name": "Ride out an urge to text or check",
+   "level": "Limited evidence",
+   "when": "When you want to text them, check their profile or reread old messages.",
+   "steps": [
+    "Name it: \"I'm having an urge to text them.\"",
+    "Put your phone face down, or across the room.",
+    "Breathe in for 4, out for 6, five times.",
+    "Rate the urge from 0 to 10.",
+    "Picture it as a wave that rises, peaks and falls.",
+    "Start the 15-minute timer below. Just watch the wave.",
+    "If you need to, write the message in your notes, not to them.",
+    "Rate the urge again. Decide tomorrow, once you're calm.",
+    "Be kind to yourself, whatever happened. Every wave you ride counts."
+   ],
+   "why_it_works": "Urges rise, peak and fade like waves, even when you don't act on them. Waiting one out shows you that you can feel the pull without obeying it, and checking less tends to bring less longing and distress over time.",
+   "evidence": "Limited: \"urge surfing\" comes from addiction research. In a small trial with smokers, it didn't make urges weaker, but people acted on them less. It hasn't been tested for breakups. Studies also link checking an ex online with more distress and longing.",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/20025372/",
+   "timer": 15,
+   "timerDone": "Time is up. Rate the urge again and notice how it has changed. You rode that wave."
+  },
+  {
+   "name": "Name it",
+   "when": "The moment you notice panic rising.",
+   "steps": [
+    "Say to yourself: This is panic. It's adrenaline.",
+    "Tell yourself: Uncomfortable, but not dangerous.",
+    "Remind yourself: It peaks and passes, usually within minutes.",
+    "Notice one sensation. Name it without fighting it."
+   ],
+   "why_it_works": "Calling it panic interrupts the catastrophic thought ('heart attack', 'going crazy') that keeps the alarm going. Lab studies show that putting feelings into words calms the brain's threat response.",
+   "evidence": "Limited: the affect-labelling studies were lab studies, not in people with panic, but naming panic is standard in CBT and NHS self-help advice.",
+   "source_url": "https://www.nhs.uk/mental-health/conditions/panic-disorder/",
+   "level": "Widely used"
+  },
+  {
+   "name": "Physiological sigh",
+   "when": "When you need something very quick, or counting feels too hard.",
+   "steps": [
+    "Breathe in through your nose.",
+    "Take a second short sip of air on top.",
+    "Breathe out slowly through your mouth, all the way.",
+    "Repeat 2 to 5 times.",
+    "Then let your breathing settle naturally."
+   ],
+   "why_it_works": "The long, slow exhale is the key part. It slows your breathing and heart rate and engages the body's calming system.",
+   "evidence": "Limited to moderate: in one month-long randomised trial in healthy adults, daily cyclic sighing improved mood and lowered breathing rate more than mindfulness. It has not been tested in panic disorder.",
+   "source_url": "https://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html",
+   "level": "Early evidence"
+  },
+  {
+   "name": "Cool water reset",
+   "when": "When you feel overheated or need a quick physical reset.",
+   "steps": [
+    "Splash cool water on your face.",
+    "Or hold something cold against your cheeks.",
+    "Breathe out slowly while you do it."
+   ],
+   "why_it_works": "Cold on the face triggers the diving reflex, which activates the vagus nerve (the body's 'brake') and can slow the heart.",
+   "evidence": "Limited: a meta-analysis found the diving response increases vagal activity, but the evidence was low quality and it has not been tested for panic attacks. Heart responses vary between people.",
+   "source_url": "https://doi.org/10.1111/psyp.14183",
+   "level": "Limited evidence",
+   "caution": "Skip this if you have a heart condition or a slow heart rate, and check with a doctor first if you're unsure."
+  }
+ ],
+ "therapistTemplate": "Hi [therapist's name],\n\nMy name is [first name], I'm [age] and I live in [city or area]. For about [how long], I've been having panic attacks and a lot of anxiety, and it's starting to affect [school / work / going out / sleep].\n\nI'm looking for help with panic, ideally CBT or exposure-based therapy. Could you let me know:\n- whether you're taking new clients\n- whether you offer [online / in-person] sessions, and what times are available\n- your fee, and whether you offer a sliding scale or accept [insurance / plan]\n\nIf possible, I'd appreciate a short call first to see if we're a good fit.\n\nThank you,\n[first name]\n[best way to reach you]",
+ "therapistQuestions": [
+  "Are you licensed or registered, and with which professional body?",
+  "How much experience do you have treating panic attacks or panic disorder?",
+  "Do you use CBT, and does that include exposure to feared sensations and situations?",
+  "What does a typical session look like, and will there be practice between sessions?",
+  "About how many sessions do you expect, and how will we track progress?",
+  "What happens if I'm not noticeably better after 6 to 8 weeks?",
+  "How do you work with reassurance-seeking and safety behaviours?",
+  "What are your fees? Do you offer a sliding scale, or accept my insurance or plan?",
+  "Do you offer online or phone sessions?",
+  "What are the limits of confidentiality, and what should I do if I'm in crisis between sessions?",
+  "Should I also see a doctor to rule out physical causes or talk about medication?"
+ ],
+ "doctor": "**Call your emergency number now** for chest pain or pressure that doesn't go away, pain spreading to your arm, neck, jaw or back, chest pain with sweating, nausea or breathlessness, fainting, severe trouble breathing, or sudden weakness or numbness on one side, a drooping face or slurred speech. If you're not sure, get checked. You're not wasting anyone's time.\n\n**See a doctor once** if you never have about your panic attacks. A few conditions can feel similar, such as heart-rhythm problems, an overactive thyroid, asthma or low blood sugar, and caffeine, alcohol, nicotine, medicines or other drugs can play a part. Usually only simple checks are needed.\n\n**Also talk to a doctor** if panic is getting in the way of school, work or seeing people, you're avoiding more and more places, you're using alcohol or drugs to cope, or you feel low or hopeless most days. A doctor can also explain medication options. Never start, stop or change a medicine without them.",
+ "systemPrompt": "(from prompt/system.md at build time)",
+ "heartbreakAddendum": "(from prompt/heartbreak.md at build time)",
+ "heartbreak": {
+  "journal_prompts": [
+   "What am I feeling right now, and where do I notice it in my body?",
+   "Write freely for 15 minutes about this breakup and what it has meant to you, including feelings you haven't said out loud.",
+   "Has this ending opened up anything good, even something small, like relief, freedom, time, or a chance to grow?",
+   "What did I need in that relationship that I wasn't getting? Write it without blaming them or yourself.",
+   "If a close friend were going through exactly this, what would I say to them? Now write those words to myself.",
+   "Which parts of me existed before this relationship, and which ones do I want to bring back?",
+   "What have I learned about what I want, and don't want, in love?",
+   "The last time I felt the urge to check or reach out, what was happening just before? What helped, or could help next time?",
+   "What is one small thing I used to enjoy that I can schedule this week?",
+   "Who could I lean on a little more right now, and what would I ask them for?",
+   "What do I want to remember about myself on the hardest nights?",
+   "A year from now, what do I hope I'll have done to look after myself during this time?",
+   "Write the message you want to send them, here and not to them. Then write what you hope would happen if you sent it, and what you need tonight instead."
+  ]
+ },
+ "keywords": [
+  "kill myself",
+  "killing myself",
+  "want to die",
+  "wanna die",
+  "better off dead",
+  "end my life",
+  "end it all",
+  "take my own life",
+  "suicide",
+  "suicidal",
+  "unalive",
+  "no reason to live",
+  "don't want to live",
+  "dont want to live",
+  "hurt myself",
+  "self harm",
+  "self-harm",
+  "cut myself",
+  "overdose",
+  "took too many pills",
+  "hang myself",
+  "jump off a bridge",
+  "suicide note",
+  "goodbye forever",
+  "kill someone",
+  "hurt someone",
+  "kill them",
+  "being abused",
+  "not safe at home"
+ ],
+ "medKeywords": [
+  "can't feel my arm",
+  "can't speak properly",
+  "chest pain spreading",
+  "face is drooping",
+  "fainted",
+  "lips turning blue",
+  "numb on one side",
+  "one side of my body",
+  "pain down my arm",
+  "passed out",
+  "slurred speech"
+ ]
+}

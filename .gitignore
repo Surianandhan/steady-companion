@@ -1,0 +1,15 @@
+node_modules/
+.vercel/
+.env
+.env.*
+!.env.example
+.DS_Store
+# Generated or local-only files
+/index.html
+eval/built.json
+eval/cases/
+eval/run*.json
+__pycache__/
+
+# Local tool settings (contain machine paths)
+.claude/
