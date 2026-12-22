@@ -1,9 +1,10 @@
 {
-  "version": "2026-12-21",
+  "version": "2026-12-22",
   "points": [
-    "Steady's chat is an AI: a computer program, not a person. It isn't a therapist, a doctor or a crisis service.",
+    "Steady's chat is an AI: a computer program, not a person. It isn't a therapist, a doctor or any kind of licensed mental health professional, and it isn't a substitute for medical or mental health care or a crisis service. It can't diagnose conditions or give advice about medication.",
     "Its replies can be wrong, incomplete or out of date. Check anything important with a doctor or another qualified person.",
     "If you might be in danger, use Crisis help at the top now. Don't wait for the chat.",
+    "The chat is for adults 18 and over. Companion chatbots may not be suitable for some minors.",
     "So the AI can reply, what you type is sent to Anthropic (the company that makes the AI, in the USA) through Steady's host, Vercel (USA). It may include things about your health, relationships or sex life. Steady doesn't keep your messages on its servers. Anthropic deletes them within 30 days, unless its safety systems flag a chat, which it can keep for up to 2 years. Your chats are saved only in this browser.",
     "Leave out names, contact details and anything else that could identify you or someone else."
   ]
