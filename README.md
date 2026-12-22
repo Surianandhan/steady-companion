@@ -2,6 +2,8 @@
 
 A free, calm companion for panic attacks, anxiety and heartbreak.
 
+**Open it:** [steady-companion-chi.vercel.app](https://steady-companion-chi.vercel.app). It works on phones and computers, and can be added to your home screen.
+
 - **Breathe** with a moon that grows and shrinks over a quiet harbour.
 - **Ground** yourself with 5-4-3-2-1 and other skills from CBT and acceptance-based therapy.
 - **Journal** privately: a panic log, a thought record and "heart pages" for love and loss.
