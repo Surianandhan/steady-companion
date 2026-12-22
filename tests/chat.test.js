@@ -311,16 +311,28 @@ test('offers chat only where Anthropic supports it, and not where the owner choo
   assert.equal(await status({}), 200, 'no location header (local development) is allowed');
 });
 
+test('off by default in the EU, the EEA and the UK, unless the owner lifts it', async () => {
+  const run = async (env, c) => { const { handle } = setup({}, env); const r = await handle(req(chat(hello), { geo: { 'x-vercel-ip-country': c } })); await r.text(); return r.status; };
+  for (const c of ['DE', 'FR', 'IE', 'ES', 'SE', 'PL', 'NO', 'IS', 'LI', 'GB', 'RE', 'GP', 'AX']) assert.equal(await run({}, c), 451, c);
+  for (const c of ['CH', 'US', 'CA', 'IN', 'AU', 'NZ', 'SG', 'MY', 'PH', 'JE', 'PR']) assert.equal(await run({}, c), 200, c);
+  assert.equal(await run({ CHAT_BLOCKED_COUNTRIES: '' }, 'GB'), 451, 'an empty value keeps the default');
+  assert.equal(await run({ CHAT_BLOCKED_COUNTRIES: ' ' }, 'DE'), 451);
+  assert.equal(await run({ CHAT_BLOCKED_COUNTRIES: 'none' }, 'GB'), 200, '"none" blocks no country');
+  assert.equal(await run({ CHAT_BLOCKED_COUNTRIES: 'NZ' }, 'GB'), 200, 'owner list replaces the default');
+  assert.equal(await run({ CHAT_BLOCKED_COUNTRIES: 'NZ' }, 'NZ'), 451);
+});
+
 test('location defaults: cautious US states, refuse unknown location on Vercel, optional allowlist', async () => {
   const run = async (env, geo) => { const { handle } = setup({}, env); const r = await handle(req(chat(hello), { geo })); await r.text(); return r.status; };
   const us = (st) => ({ 'x-vercel-ip-country': 'US', 'x-vercel-ip-country-region': st });
   for (const st of ['IL', 'NV', 'ME', 'RI', 'UT']) assert.equal(await run({}, us(st)), 451, st);
   assert.equal(await run({}, us('NY')), 200);
+  assert.equal(await run({ CHAT_BLOCKED_REGIONS: '' }, us('IL')), 451, 'an empty value keeps the default');
   assert.equal(await run({ CHAT_BLOCKED_REGIONS: 'none' }, us('IL')), 200, '"none" blocks no region');
   assert.equal(await run({ VERCEL: '1' }, {}), 451, 'unknown location on Vercel');
-  assert.equal(await run({ VERCEL: '1' }, { 'x-vercel-ip-country': 'GB' }), 200);
+  assert.equal(await run({ VERCEL: '1' }, { 'x-vercel-ip-country': 'IN' }), 200);
   assert.equal(await run({ CHAT_ALLOWED_COUNTRIES: 'IN, NZ' }, { 'x-vercel-ip-country': 'IN' }), 200);
-  assert.equal(await run({ CHAT_ALLOWED_COUNTRIES: 'IN, NZ' }, { 'x-vercel-ip-country': 'GB' }), 451);
+  assert.equal(await run({ CHAT_ALLOWED_COUNTRIES: 'IN, NZ' }, { 'x-vercel-ip-country': 'AU' }), 451);
   assert.equal(await run({ CHAT_ALLOWED_COUNTRIES: 'IN, CN' }, { 'x-vercel-ip-country': 'CN' }), 451, 'never outside Anthropic\'s list');
   assert.equal(await run({ CHAT_ALLOWED_COUNTRIES: 'none' }, { 'x-vercel-ip-country': 'IN' }), 451, '"none" switches chat off');
 });
